@@ -4,7 +4,7 @@ description: >-
   Beschreibung der Funktionen zur Koordination und transparenten
   Aufgabenverteilung
 published: true
-date: '2021-11-30T15:07:26.831Z'
+date: '2026-12-26T10:34:16.235Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-02T21:06:37.853Z'
@@ -20,11 +20,11 @@ Foodcoops funktionieren meist nur durch die freiwillige und untentgeltliche Mita
 
 Wenn diese Funktion von deiner Foodcoop verwendet wird, findest du eine Liste der aktuell anstehenden Aufgaben in der Foodsoft [am Dashboard unter *Offene Aufgaben*](/de/documentation/usage/navigation):
 
-![aufgaben-offen.png](/uploads-de/usage_tasks-cooperate_aufgaben-offen.png)
+![aufgaben-offen.png](/uploads-de/usage-tasks-cooperate-aufgaben-offen.png)
 
 sowie dort unter *Alle Aufgaben anzeigen* oder im Menü [Foodcoop \> Aufgaben](/de/documentation/usage/navigation):
 
-![aufgaben1.png](/uploads-de/usage_tasks-cooperate_aufgaben1.png)
+![aufgaben1.png](/uploads-de/usage-tasks-cooperate-aufgaben1.png)
 
 ## Aufgabe übernehmen
 
@@ -59,7 +59,7 @@ Du hast dich z.B. versehentlich für eine Aufgabe gemeldet, und möchtest dich w
 1. Unter **Verantwortlichen** entferne deinen Namen aus der Liste, indem du auf das x rechts neben deinem Namen bzw. deiner Bestellgruppe klickst
 1. Speichern mit „Aufgabe aktualisieren“
 
-![aufgabe2.png](/uploads-de/usage_tasks-cooperate_aufgabe2.png)
+![aufgabe2.png](/uploads-de/usage-tasks-cooperate-aufgabe2.png)
 
 ## Aufgabe selbst anlegen
 
