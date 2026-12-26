@@ -4,7 +4,7 @@ description: >-
   Erklärung zu globalen/administrativen Einstellungen der Foodsoft (Menü:
   "Administration")
 published: true
-date: '2026-08-03T11:58:12.676Z'
+date: '2026-12-26T10:34:15.892Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-21T00:20:52.701Z'
@@ -41,10 +41,10 @@ Siehe auch [Bankkonto](/de/documentation/admin/finances/bank-accounts).
 
 Links im Foodsoft-Menü "Links" verwalten.
 
-![links-menue.png](/uploads-de/admin_settings_links-menue.png)
+![links-menue.png](/uploads-de/admin-settings-links-menue.png)
 
 ## Beispiel
-![admin_settings_links-example.png](/uploads-de/admin_settings_links-example.png)
+![admin_settings_links-example.png](/uploads-de/admin-settings-links-example.png)
 
 # Einstellungen
 
