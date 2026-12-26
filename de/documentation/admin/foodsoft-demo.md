@@ -2,7 +2,7 @@
 title: Foodsoft Demoinstallationen
 description: Zum Ausprobieren der Foodsoft
 published: true
-date: '2026-12-26T10:34:00.353Z'
+date: '2021-10-03T10:21:31.844Z'
 tags: []
 editor: markdown
 dateCreated: '2021-06-06T13:23:54.170Z'
