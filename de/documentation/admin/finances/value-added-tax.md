@@ -2,7 +2,7 @@
 title: Brutto, Netto, Mehrwertsteuer
 description: Steuerliches in Foodcoop erfassen und verwalten
 published: true
-date: '2026-12-26T10:34:00.254Z'
+date: '2022-10-30T19:59:41.836Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-22T09:16:46.231Z'
