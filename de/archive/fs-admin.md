@@ -2,10 +2,10 @@
 title: Foodsoft Administration
 description: Überblicksseite
 published: true
-date: 2021-10-02T16:45:31.425Z
-tags: 
+date: '2026-12-26T10:34:00.284Z'
+tags: []
 editor: markdown
-dateCreated: 2021-04-22T10:45:20.515Z
+dateCreated: '2021-04-22T10:45:20.515Z'
 ---
 
 # Foodsoft Administration
@@ -20,3 +20,4 @@ Was die Foodosft alles kann, wobei und wie sie eure Foodcoop unterstützen kann,
 - [Benutzerinnen (Menü Administration)](/de/documentation/admin/users)
 - [Einstellungen (Menü Administration)](/de/documentation/admin/settings)
 {.links-list}
+
