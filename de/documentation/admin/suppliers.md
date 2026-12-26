@@ -2,7 +2,7 @@
 title: Lieferantinnen und Artikel
 description: Verwaltung von Lieferantinnen und Artikeln (Foodsoft-Menü "Artikel")
 published: true
-date: '2026-04-12T00:23:37.470Z'
+date: '2026-12-26T10:34:16.286Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-20T21:50:56.992Z'
@@ -24,7 +24,7 @@ Weitere Infos siehe "Bearbeiten".
 > Da eine Lieferantin nur mit Schwierigkeiten wieder gelöscht werden kann (siehe unten), bitte nur Lieferantinnen anlegen, wenn das auch wirklich benötigt wird. Zum Herumprobieren am Besten eine [Foodsoft Demoversion](/de/documentation/admin/foodsoft-demo) verwenden.
 {.is-warning}
 
-![lieferantin-neu.png](/uploads-de/admin_suppliers_lieferantin-neu.png)
+![lieferantin-neu.png](/uploads-de/admin-suppliers-lieferantin-neu.png)
 
 
 ## Bearbeiten
@@ -149,7 +149,7 @@ Die Zahl vor der Einheit ist die Mindestmenge bzw. **Gebindegröße**. Sie besti
 {.is-danger}
 
 
-![prod-artikel-mindestbestellmenge.png](/uploads-de/admin_suppliers_prod-artikel-mindestbestellmenge.png)
+![prod-artikel-mindestbestellmenge.png](/uploads-de/admin-suppliers-prod-artikel-mindestbestellmenge.png)
 
 > Die Einheit, rechts der Markierung, gibt die Mengen an, in der Bestellt werden kann.
 >
@@ -256,10 +256,10 @@ Kann von Lieferantin übernommen, selbst gewählt oder auch leer gelassen werden
 1. "Neuer Artikel" anklicken
 1. Weitere Infos siehe "Artikel bearbeiten"
 
-![neuer-artikel-1.png](/uploads-de/admin_suppliers_neuer-artikel-1.png)
+![neuer-artikel-1.png](/uploads-de/admin-suppliers-neuer-artikel-1.png)
 
 Mit dem Scrollbalken rechts nach unten scrollen, um die unteren Eingabefelder sichtbar zu machen:
-![neuer-artikel-2.png](/uploads-de/admin_suppliers_neuer-artikel-2.png)
+![neuer-artikel-2.png](/uploads-de/admin-suppliers-neuer-artikel-2.png)
 
 > Wenn du ins Dunkle außerhalb des Eingabefeldes klickst, bewirkt es das gleiche wie wenn du auf "Schließen" drückst, und alle Änderungen sind verloren.
 {.is-warning}
@@ -276,7 +276,7 @@ Mit dem Scrollbalken rechts nach unten scrollen, um die unteren Eingabefelder si
 1. in der entsprechenden Zeile direkt auf "Artikel" 
 1. In der Zeile des Artikels "Bearbeiten" anklicken
 
-![prod-artikel-bearbeiten.png](/uploads-de/admin_suppliers_prod-artikel-bearbeiten.png)
+![prod-artikel-bearbeiten.png](/uploads-de/admin-suppliers-prod-artikel-bearbeiten.png)
 
 
 ## Artikel aktualisieren
@@ -367,7 +367,7 @@ Kategorien
 
 Die Bestellliste sieht dann beispielsweise so aus (dargestellte Kategorien Eingemachtes, Essig und Gemüse):
 
-![bestellung-kategorien.png](/uploads-de/admin_suppliers_bestellung-kategorien.png)
+![bestellung-kategorien.png](/uploads-de/admin-suppliers-bestellung-kategorien.png)
 
 ### Beispiel Weinlieferantin
 - Rotwein
