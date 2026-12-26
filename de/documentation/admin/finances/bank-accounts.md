@@ -1,18 +1,20 @@
 ---
 title: Bankkonto mit Foodsoft verknüpfen
-description: Automatisierte Erfassung von neuen und bestehenden Überweisungen (Menü: "Finanzen" > "Bankkonten")
+description: >-
+  Automatisierte Erfassung von neuen und bestehenden Überweisungen (Menü:
+  "Finanzen" > "Bankkonten")
 published: true
-date: 2026-10-24T14:48:19.708Z
-tags: 
+date: '2026-12-26T10:34:00.048Z'
+tags: []
 editor: markdown
-dateCreated: 2021-04-20T23:17:42.160Z
+dateCreated: '2021-04-20T23:17:42.160Z'
 ---
 
 # Einleitung
 
 ## Was ermöglicht die Bankanbindung?
 
-Die Foodcoop bietet die Option einer Bankanbindung. Wenn eingerichtet, ermöglicht dies der Foodsoft, die Bankkontozeilen der Vereinskonten zu importieren, und  Überweisungen von [Rechnungen](/de/documentation/admin/finances/invoices#über-die-bankanbindung-bezahlen) zu tätigen und in Folge als bezahlt zu markieren. 
+Die Foodcoop bietet die Option einer Bankanbindung. Wenn eingerichtet, ermöglicht dies der Foodsoft, die Bankkontozeilen der Vereinskonten zu importieren, und  Übweisungen von Rechnungen zu tätigen (in Arbeit) und in Folge als bezahlt zu markieren. 
 
 Dies bietet folgende Vorteile:
 - **Überweisungen der Mitglieder** auf das Vereinskonto können von der Foodsoft automatisiert durch die Verwendung von Zahlunsgreferenzcodes automatisch erkannt und den Bestellgruppen zugeordnet werden. So entfällt der manuelle Prozess, z.B. Bestellguthaben oder Mitgliedsbeitrag den Bestellgruppen in der Foodsoft gut zu geschreiben. 
@@ -159,7 +161,6 @@ Um ein Bankkonto anzulegen ist eine Berechtigung als Administrator erforderlich.
 - Beschreibung 
 - Kontostand: hier einmalig den aktuellen Kontostand des Bankkontos eingeben. Dieser wird benötigt, um aus den zukünftigen Transaktionen den aktuellen Kontostand in der Foodsoft anzeigen zu können
 - Bankgateway: den zuvor angelegten Bankgateway auswählen.
-- Startdatum für Importe (optional): ab diesem Tag werden beim **ersten** Import Buchungen geholt. Bleibt das Feld leer, sind es die letzten 12 Monate. Sobald Buchungen importiert wurden, hat das Feld keine Wirkung mehr. Das Datum im Format `2026-01-15` eingeben.
 
 Mit *Bank account erstellen* wird das Bankkonto in der Foodsoft angelegt. 
 
@@ -260,12 +261,6 @@ Das Importieren der Kontozeilen erfolgt bei den meisten Bankanbindungen nicht au
 3.  Neue Kontozeilen werden in die Foodsoft importiert, die Anzahl der Transaktionen wird angezeigt. Die Buchungszeilen werden zunächst noch nicht bearbeitet, es finden während des Imports keine Foodsoft-Transaktionen für Mitglieder statt, es werden keine Rechnungen als bezahlt markiert, und noch keine Finanzlinks erstellt, erkennbar an den grünen Schaltflächen in der Spalte Finanzlink *Hinzufügen*.
 4.  *Finanzen > Bankkonten > Transaktionen zuordnen*: durch diese Funktion werden Foodsoft Transaktionen auf Basis der Zahlungsreferenzcodes in den Überweisungen durchgeführt, Rechnungen als bezahlt markiert und die neu importierten Kontozeilen mit Finanzlinks den enstprechenden Transaktionen und Rechnungen zugeordnet, wie im Folgenden beschrieben. 
 
-
-> Über den kleinen Pfeil neben *Importieren* gibt es **Neu konfigurieren und importieren**. Damit kannst du die Verbindung zur Bank neu einrichten, z.B. wenn sich die Zugangsdaten geändert haben. Der Pfeil ist nur für Administratorinnen und die beim Bankgateway eingetragene *Bedienerlos-Benutzerin* sichtbar.
-{.is-info}
-
-> Kommt nach der Rückkehr von der Bank die Meldung, dass der Link abgelaufen oder bereits verwendet ist, starte den Import nochmals. Zwischen dem Klick auf *Importieren* und der Rückkehr zur Foodsoft dürfen höchstens 15 Minuten liegen.
-{.is-info}
 
 ## Transaktionen zuordnen
 
@@ -409,3 +404,4 @@ Die Wohungsgenossenschaft, die den Lagerraum vermietet, bucht monatlich 200 Euro
 2. Nach Ablauf eines Jahres erstellt die FC in der Foodsoft eine (fiktive) Jahres-**Rechnung** für die Lieferantin „Wohnungsgenossenschaft“ über 12 x 200 = 2.400 Euro mit Rechnungsdatum = bezahlt-am-Datum = Enddatum des Rechnungszeitraums sowie einer Rechnungsbetreff z.B. für den Zeitraum: `Oktober 2019 bis September 2020`. Noch besser wäre es, die Jahresabrechnung und deren Zeitraum zu verwenden. 
 3.  Unter *Finanzen \> Bankkonten* bei einer der 12 Abbuchungen (noch ohne Finanzlink) „hinzufügen“, Rechnung hinzufügen, die soeben erstellte Rechnung auswählen, dann 
 4.  mit *Banktransaktion hinzufügen* die restlichen 11 Abbuchungen ebenfalls dem selben **Finanzlink zuweisen**. 
+
