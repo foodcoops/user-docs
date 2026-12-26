@@ -1,11 +1,13 @@
 ---
 title: Mein Profil & Bestellgruppe
-description: Erklärung des eigenen Foodsoft-Kontos und -Bestellgruppe, persönliche Einstellungen, Zahlungsreferenzrechner
+description: >-
+  Erklärung des eigenen Foodsoft-Kontos und -Bestellgruppe, persönliche
+  Einstellungen, Zahlungsreferenzrechner
 published: true
-date: 2025-12-16T16:46:49.615Z
-tags: 
+date: '2026-12-26T10:33:59.558Z'
+tags: []
 editor: markdown
-dateCreated: 2021-04-02T20:58:16.893Z
+dateCreated: '2021-04-02T20:58:16.893Z'
 ---
 
 Hier findest du erklärt, was die Einträge im Menü mit deinem Namen für eine Funktion haben, mit denen du dein Profil und deine persönlichen Einstellungen bearbeiten kannst, dein Foodsoft-Konto anschauen kannst und (falls in deiner Foodcoop aktiviert) zum Guthaben Aufladen den Zahlungsreferenz-Rechner verwenden kannst:
@@ -91,7 +93,7 @@ Die Sprache auswählen, in der die Foodsoft angezeigt wird. Das ändert zwar die
 
 ## Privatsphäre
 
-Unter Privatsphäre kannst du selbst einstellen, ob deine Telefonnummer und Emailadresse für andere Mitglieder sichtbar sind. Wenn nicht aktiviert, sind sie nur für Foodsoft Administratorinnen sichtbar. Ob sie bei neuen Benutzerinnen von Anfang an sichtbar sind, hängt von den [Einstellungen](/de/documentation/admin/settings#sonstiges) deiner Foodcoop ab.
+Unter Privatsphäre kannst du selbst einstellen, ob deine Telefonnummer und Emailadresse für andere Mitglieder sichtbar sind. Wenn nicht aktiviert, sind sie nur für Foodsoft Administratorinnen sichtbar. 
 
 > Oft ist es praktisch, dass andere Mitglieder dich telefonisch erreichen können, z.B. wenn du beim Abholen etwas vergessen hast. Daher wär es gut, wenn du beides aktivierst.
 {.is-info}
