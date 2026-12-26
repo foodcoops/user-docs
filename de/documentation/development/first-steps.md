@@ -22,7 +22,7 @@ Die Foodsoft ist eine frei zugängliche Software, geschrieben in der Sprache Rub
 Folgende Links führen zu den Github Repositories:
 - https://github.com/foodcoops/foodsoft – der Hauptzweig der Foodsoft. Sobald du dich registrierst und selbst Änderungen durchführst, solltest du einen Fork für deine Änderungen anlegen, der dann unter https://github.com/DEIN_GITHUB_BENUTZERNAME/foodsoft erreichbar ist.
    - Dokumentation zur Foodsoft Entwicklung: https://github.com/foodcoops/foodsoft/tree/master/doc
-- https://github.com/foodcoopsat/foodsoft – eine Abspaltung („Fork“) des Hauptzweigs, der den Stand der Foodsoft am IG Foodcoops Server (https://app.foodcoops.at/...) wiederspiegeln sollte. Manche Erweiterungen sind hier für die österreichischen Foodcoops integriert, die für Foodcoops in anderen Ländern nicht „relevant“ sind.
+- https://github.com/foodcoopsat/foodsoft – eine Abspaltung („Fork“) des Hauptzweigs, mit Anpassungen für die österreichischen Foodcoops. Die meisten Erweiterungen daraus, z.B. Bankanbindung, Finanzbericht und die Schnittstelle für die Abhol-Apps, sind mit Foodsoft 5 im Hauptzweig enthalten.
 - https://github.com/bankproxy - Erweiterung für Bankanbindung österreichische Banken
 # Installation der Foodsoft
 
@@ -122,7 +122,8 @@ Daher empfihelt sich, wie folgt beschrieben nur die wirklich benötigten Tabelle
     - mail_delivery_status : 1 %
     - *articles* : 1 %
     - oauth_access_grants : 1 %
-    - *article_prices* : 1 %
+    - *article_versions* (bis Foodsoft 4: *article_prices*) : 1 %
+    - *article_unit_ratios*, *article_units* (neu in Foodsoft 5)
     - *orders* : 1 %
     - pages : 1 %
   - nicht benötigte Tabellen können auch weg gecklickt werden, wenn z.B. sie beim Importieren Probleme machen. Einzelne Tabellen können auch später nachgeladen werden. Im Beispiel hat es funktioniert, indem die Daten der Tabellen *documents, messages und messages_recepients* weg gelassen wurden: documents aufgrund der hohen Datenmenge, messages weil es Probleme mit den importierten Daten gab. 
@@ -166,6 +167,23 @@ Allgemeine Einführungen zum Ruby Framework für Web-Applikationen:
 - **Simple Form** aims to be as flexible as possible while helping you with powerful components to create your forms: https://github.com/heartcombo/simple_form
 
 
+# Plugins
+
+Manche Funktionen sind als Plugins umgesetzt und liegen im Verzeichnis `plugins/`. Im `Gemfile` ist festgelegt, welche installiert werden.
+
+| Plugin | Funktion | im Hauptzweig installiert |
+|---|---|---|
+| discourse, documents, links, messages, polls, wiki | Anmeldung über Discourse, Dokumente, Links, Nachrichten, Umfragen, Wiki | ja |
+| b85 | Bestellungen im Format BNN/B85 per FTP | nein |
+| current_orders | zusätzliche Ansichten für laufende Bestellungen | nein |
+| mollie | Online-Zahlung über Mollie | nein |
+| pickup_api | Schnittstelle für Abhol- und Aufteil-Apps | nein |
+| printer | Bestellungen automatisch ausdrucken | nein |
+| services | Menü *Dienste* mit Verknüpfung zu einer externen Anwendung (ersetzt das Plugin *pyapp*) | nein |
+| uservoice | Feedback über UserVoice | nein |
+
+Bei Plugins, die nicht installiert sind, ist die entsprechende Zeile im `Gemfile` auskommentiert. Manche müssen zusätzlich in `config/app_config.yml` oder in den Einstellungen aktiviert werden. Näheres steht in der jeweiligen `README.md`.
+
 # Foodsoft Daten Struktur
 
 https://github.com/foodcoop-adam/foodcoop-adam.github.io/blob/developer-docs/design_diagrams/201404-generated_erd_v3.pdf
@@ -203,8 +221,11 @@ Hier finden Datenverarbeitungen statt. /app/controllers/orders_controller.rb ent
 
 Über das API können sich externe Anwendungen mit der Foodsoft verbinden und Daten austauschen bzw. Aktionen in der Foodsoft durchführen. 
 
-## API V1
-- https://raw.githubusercontent.com/foodcoops/foodsoft/master/doc/swagger.v1.yml
+Es gibt zwei Versionen nebeneinander:
+- **V1** (`/api/v1`) funktioniert weiterhin für bestehende Anwendungen.
+- **V2** (`/api/v2`) enthält die neuen Artikel- und Einheitenfelder. Neue Anwendungen sollten diese Version verwenden. 
+
+Eine Beschreibung aller Funktionen findest du auf jeder Foodsoft-Installation mit offiziellem Docker-Image unter `/api-docs`, z.B. http://localhost:3000/api-docs. In einer Entwicklungsumgebung muss sie zuerst mit `RAILS_ENV=test rails rswag` erzeugt werden.
 
 Query-Strings Beschreibung:
 https://github.com/activerecord-hackery/ransack

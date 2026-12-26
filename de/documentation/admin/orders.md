@@ -123,7 +123,7 @@ Empfehlung, Bestellungen erst mit einem Enddatum zu versehen bzw. zu beenden, we
 
 - **keine automatische Aktion:** die Bestellung bleibt offen. Sinnvoll, wenn eine Mindestbestellmenge erreicht werden soll, und die Bestellung so lange hinausgezögert werden soll, bis sie erreicht wird. Oder wenn unklar ist, wann die Lieferung genau erfolgen wird (Abholdatum unbekannt).
 - **Bestellung beenden**: die Bestellung wird automatisch beendet, und kann dann auch nicht mehr geöffnet werden.
-- **Bestellung beenden und an Lieferantin schicken:** die Bestellliste wird von der Foodsoft automatisch als PDF Anhang per Email an die Lieferantin und an das Foodsoft Mitglied geschickt. 
+- **Bestellung beenden und an Lieferantin schicken:** die Bestellliste wird von der Foodsoft automatisch als PDF Anhang per Email an die Lieferantin und an das Foodsoft Mitglied geschickt. Ist bei der Lieferantin eine andere [Bestellmethode](/de/documentation/admin/suppliers#bestellmethode-und-bestell-url) eingestellt, wird die Bestellung auf diesem Weg übermittelt. 
 - **Bestellung beenden und an Lieferantin schicken sofern die Mindestbestellmenge erreicht wurde**: bei jeder Lieferantin kann eine Mindestbestellmenge als Geldbetrag angegeben werden. Er wird mit dem Brutto-Wert der Bestellung verglichen, der Mehrwertsteuer und Pfand(!) enthält. Dieser Mindestbetrag und wieviel davon schon erreicht wurde, wird den Bestellgruppen beim Bestellen angezeigt. Wenn die Bestellung nicht zustande kommt, sollte
   - Eine Nachricht an die Bestellgruppen geschickt werden (Funktion „An die Mitglieder schicken, die bei einer Bestellung etwas bestellt haben“, siehe [Kommunikation](/de/documentation/usage/communication)). Diese Funktion kann auch direkt über das Brief Symbol beim Bearbeiten der Bestellung ausgelöst werden.
   - Bestellen \> Bestellverwaltung \> Beendet \> Bestellung (Zeile mit der betroffenen Bestellung suchen)... \> in Empfang nehmen, Alle auf Null setzen, Bestellung in Empfang nehmen. Damit wird dann auch nichts abgerechnet, und die auf den Bestelllisten (Bestellen \> Abholtage) scheint bestellt: x, erhalten: 0 auf, in grau statt schwarz. Das sollte idealerweise möglichst rasch nachdem die Bestellung gescheitert ist, passieren, damit es bei den ausgedruckten Bestelllisten (siehe unten) berücksichtigt ist. 
@@ -243,6 +243,7 @@ Das macht aber eigentlich nur Sinn, um das **Abholdatum anzupassen** oder nachzu
 # Bestelllisten für Lieferantinnen
 
 - **Automatisch** (siehe oben beim Anlegen einer Bestellung: Endeaktion ...  an Lieferantin schicken) über die Foodsoft: Foodsoft versendet Email an Lieferantin mit automatisch erstellter Bestellliste als PDF und CSV Datei im Anhang, CC an FC Mitglied, das die Bestellung erstellt hat.
+- Ist bei der Lieferantin die [Bestellmethode](/de/documentation/admin/suppliers#bestellmethode-und-bestell-url) **FTP (BNN/B85)** eingestellt, wird statt der E-Mail eine Bestelldatei auf den Server der Lieferantin geladen. 
 - **Manuell**:
     - Über die Funktion Bestellverwaltung > Bestellung anzeigen > **an Lieferantin schicken**: ...
     -  Bestelllisten herunterladen (Bestellungen > Bestellverwaltung > Bestellung anzeigen > **Download > Fax PDF/Text/CSV**) und z.B. per Email versenden
@@ -253,6 +254,9 @@ Das macht aber eigentlich nur Sinn, um das **Abholdatum anzupassen** oder nachzu
 {.is-warning}
 
 > Die Fax-Downloads enthalten nur jene Artikel, von denen etwas bestellt wurde, und hier auch nur die Gesamtzahl der Artikeleinheiten, ohne die Information, welche Bestellgruppe wieviel davon bestellt hat. 
+{.is-info}
+
+> Mengen und Preise in den Bestelllisten beziehen sich auf die [Liefereinheit](/de/documentation/admin/suppliers#bestellbar-von-lieferantin-in-liefereinheit) des Artikels. Bestellen die Mitglieder zusammen 12 Gläser aus einer Kiste mit 6 Gläsern, steht in der Liste die Menge 2 mit der Einheit Kiste und dem Preis pro Kiste.
 {.is-info}
 
 ## Per E-Mail an Lieferantin schicken
@@ -305,7 +309,7 @@ In diesem Beispiel wurden bei den Artikel der Lieferantin keine Bestellnummern e
 
 ![bestellliste-faxpdf.png](/uploads-de/admin_orders_bestellliste-faxpdf.png) 
 
-> Die Artikel sind alphabetisch nach Artikelname und im Gegensatz zu den Bestelllisten bei Bestellen auch nicht nach Kategorien sortiert. Achtung z.B. bei ähnlichen Produkten in verschiedenen Kategorien, z.B. Salat (Kategorie Gemüse) und Salat (Kategorie Pflanze).  
+> Die Artikel sind nach Bestellnummer und dann alphabetisch nach Artikelname und im Gegensatz zu den Bestelllisten bei Bestellen auch nicht nach Kategorien sortiert. Achtung z.B. bei ähnlichen Produkten in verschiedenen Kategorien, z.B. Salat (Kategorie Gemüse) und Salat (Kategorie Pflanze).  
 {.is-warning}
 
 > Weitere Beispiel Screenshots
@@ -375,6 +379,10 @@ Eine Abweichung von Gesamtzahl und Summe aus den Einzelbestellungen wird durch e
 
 Die Funktion *In Empfang nehmen* ist so, dass du bei Artikeln, wo eine Anzahl abweichend von der bestellten geliefert wurde, die tatsächlich gelieferte Anzahl in das leere Feld schreibst. 
 
+- Die gelieferte Menge gibst du in der Einheit ein, die beim Artikel unter [Wird abgerechnet nach](/de/documentation/admin/suppliers#wird-abgerechnet-nach) festgelegt ist. Sie steht neben dem Eingabefeld, z.B. Glas, Kiste oder kg.
+- Willst du die Menge in einer anderen Einheit eingeben, klicke auf die Schaltfläche mit den zwei Pfeilen neben dem Feld (*Einheiten umrechnen*). Sie erscheint nur, wenn es etwas umzurechnen gibt.
+- Ist ein Feld mit einem **Schloss** gesperrt, wurde die Aufteilung dieses Artikels auf die Bestellgruppen bereits händisch angepasst. Entsperrst du das Feld und änderst die Menge, geht diese Anpassung verloren.
+
 - Es können auch **Dezimalzahlen** mit Punkt eingegeben werden (z.B: 3.5 für dreieinhalb Einheiten), wenn die gelieferte Menge von der bestellten abweicht.
 - Wenn die Bestellmenge mit der Liefermenge übereinstimmt, können die entsprechenden **Felder frei gelassen** werden. Es empfiehlt sich aber dennoch, alle Felder auszufüllen, da dadurch einfach nachvollziehbar ist, ob alle Mengen kontrolliert wurden.
 - Wenn die Bestellung komplett ausgefallen ist (z.B. weil die Mindestmenge nicht erreicht wurde), kannst du die Funktion *alle auf Null setzen* verwenden.
@@ -405,6 +413,7 @@ In der Bestellverwaltung:
 ![admin_orders_bestellung-anpassen.png](/uploads-de/admin_orders_bestellung-anpassen.png)
 
 Es können auch **Kommazahlen** bei *Bekommen* eingeben werden. 
+- Die Mengen beziehen sich auf die Einheit, nach der der Artikel abgerechnet wird.
 - Beispiel oben: 2 Bestellgruppen haben je 2 kg Äpfel bestellt, wobei 1 Bestelleinheit gleich 1 kg ist. Geliefert wurde insgesamt  4,7 statt 4 kg. Lager erhält 2,2 kg und Anton 2,5 kg. 
 
 > Die Beträge müssen immer mit Dezimalpunkt statt -komma eingegeben werden, auch wenn sie daraufhin mit Dezimalkomma angezeigt werden.
@@ -483,12 +492,20 @@ Das kann genützt werden, um Artikel mit schwankendem Gewicht bzw. Preis abzurec
 
 Manchmal ändern sich z.B. Artikelpreise zwischen Bestellung und Lieferung und müssen in der bereits abgeschlossenen, aber noch nicht abgerechneten Bestellung korrigiert werden, damit sie der Rechnung entsprechen. Unter *Finanzen > Bestellungen abrechnen* kannst du jeden Artikel bearbeiten:
 
-- Der Preis ist die einzige Artikeleigenschaft, die für jeden Artikel und jede Bestellung separat abgespeichert wird. Dadurch wirken sich Preisänderungen eines Artikels in einer Bestellung zunächst nicht auf andere Bestellungen aus: 
-  - Bei vergangenen Bestellungen soll das ja immer so sein. 
-  - Für zukünftige Bestellungen kannst du über die Option „Globalen Preis aktualisieren“ den Preis auch in der Artikelliste der Lieferantin ändern. Wird diese Option nicht angewählt, wird die Änderung nur für die aktuelle Bestellung übernommen und der Preis in der Artikelliste der Lieferantin bleibt unverändert.
-  - Alle anderen Artikeleigenschaften wie Name, Einheit usw. können nur global verändert werden, sie ändern sich also sowohl bei vergangenen Bestellungen als auch in der Artikellliste der Lieferantin und damit auch in zukünftigen Bestellungen.
+Anpassen kannst du Einheiten, Inhalt, Mindestbestellmenge, Nettopreis, Mehrwertsteuer und Pfand sowie die gesamte bestellte und gelieferte Menge.
 
-Nur wenn Artikel mit veränderten Eigenschaften in der Artikelliste der Lieferantin als neue Artikel angelegt werden (anstatt die bestehenden zu bearbeiten), werden die Eigenschaften der Artikel in früheren Bestellungen nicht beeinflusst. Die veränderten Artikel sind dann allerdings auch erst bei zukünftig neu angelegten Bestellungen verfügbar. 
+Eine Änderung wirkt sich nur auf diese Bestellung aus. Andere beendete oder abgerechnete Bestellungen bleiben unverändert. Ob sie auch für die Zukunft gilt, bestimmst du mit der Option **Globalen Preis aktualisieren**:
+
+| Globalen Preis aktualisieren | diese Bestellung | laufende und zukünftige Bestellungen, Artikelliste |
+|---|---|---|
+| nicht angewählt | geändert | unverändert |
+| angewählt | geändert | geändert |
+
+> Trotz ihres Namens gilt die Option für alle Felder in diesem Dialog, nicht nur für den Preis.
+{.is-info}
+
+> Name und Bestellnummer werden in diesem Dialog zwar angezeigt, Änderungen daran werden in 5.0.0-rc1 aber nicht gespeichert. Ändere sie in der [Artikelliste der Lieferantin](/de/documentation/admin/suppliers#artikel-bearbeiten). Das wirkt sich auf laufende und zukünftige Bestellungen aus.
+{.is-warning}
 
 
 ## Transportkosten hinzufügen
@@ -558,12 +575,13 @@ Die *Bekommen* Anzahl kannst du verändern über die +/- Tasten, oder indem du e
 
 > **Beispiel: tatsächliches Gewicht bekannt**:
 >
->Bestellt werden 2 Stück Krautkopf, in der Foodsofthinterlegt zu je 3,00 € für 2 kg/Stück und 1,50 € pro kg, also gesamt 6,00 €. Bekommen und mit der Waage abgewogen: 1,8 kg und 2,5 kg = gesamt 4,3 kg
-> - Umrechnung in Stück: 4,3 kg / 2 kg pro Stück = 2,15 Stück
-> - Preis wird automatisch zu 2,15 \* 3,00 € = 6,45 € berechnet
+> Bestellt werden 2 Stück Krautkopf. Beim [Artikel](/de/documentation/admin/suppliers#einheiten-überblick) ist hinterlegt: Inhalt 2 Kilogramm pro Stück, *Wird abgerechnet nach* Kilogramm, 1,50 € pro Kilogramm. Vorläufiger Preis: 4 kg \* 1,50 € = 6,00 €. 
+> - Bekommen und mit der Waage abgewogen: 1,8 kg und 2,5 kg = gesamt 4,3 kg
+> - Bei *Bekommen* `4.3` eingeben, eine Umrechnung in Stück ist nicht nötig
+> - Preis wird automatisch zu 4,3 \* 1,50 € = 6,45 € berechnet
 
 
-> **Beispiel: tatsächliche Kosten bekannt** 
+> **Beispiel: tatsächliche Kosten bekannt** (Artikel wird pro Stück abgerechnet)
 >
 > Bestellt werden 2 Stück Käse, in der Foodsoft hinterlegt zu je 10,00 € für 500 g/Stück und 20 € pro kg, also gesamt 20,00 €
 > - Bekommen: laut Etiketten kosten die Käse 9,50 € und 9,10 € = gesamt 18,60 €

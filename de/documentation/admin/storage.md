@@ -105,11 +105,14 @@ Unter **Artikel > Lager** auf die Bezeichnung eines Artikels klicken, um zur Det
 
 ### Artikel Bearbeiten
 
-Nur Name, Einheit, Kategorie und Notiz können bearbeitet werden. Preis, Mwst und Pfand können nicht bearbeitet werden, dazu muss eine Kopie des Artikels angelegt werden. Der Artikel muss einen anderen Namen haben. Dazu kann z.B. im neuen Artikel Jahr und Monat in der Form 2025-08 hinzugefügt werden, damit klar ist, welcher der aktuelle ist. 
+Nur Lieferantin, Name, Einheit, Inhalt, Kategorie und Notiz können bearbeitet werden. Preis, Mwst und Pfand können nicht bearbeitet werden, dazu muss eine Kopie des Artikels angelegt werden. Der Artikel muss einen anderen Namen haben. Dazu kann z.B. im neuen Artikel Jahr und Monat in der Form 2025-08 hinzugefügt werden, damit klar ist, welcher der aktuelle ist. 
 > Der Lagerstand eines Artikels kann ebenfalls nicht bearbeitet werden, aber durch eine **Inventur** angepassst werden. 
 {.is-info}
 
 
+
+> Bei Lagerartikeln gibt es nur eine einzige Einheit: Lagerstand, Preis und Bestellungen der Mitglieder beziehen sich immer auf die unter *Bestellbar von Lieferantin in* gewählte Einheit. Wenn Mitglieder einzelne Gläser aus dem Lager bestellen sollen, wähle daher `Glas` und nicht `Kiste`. Achte darauf besonders, wenn du einen Artikel der Lieferantin als Lagerartikel übernimmst, und passe Preis und Pfand an.
+{.is-warning}
 
 ### Verlauf des Lagerbestands
 

@@ -67,6 +67,26 @@ Oder du klickst im Browser einfach auf Zurück oder in der oberen Leiste auf Anz
 
 Mit den entsprechenden Kenntnissen lassen sich auch SQL-Befehle und viele Funktionen anwenden. Diese brauchst du jedoch für die folgenden Anleitungen nicht.
 
+## Änderungen in Foodsoft 5
+
+Wenn du eigene SQL-Abfragen für Artikel verwendest, musst du sie nach dem Umstieg auf Foodsoft 5 anpassen:
+
+- Die Tabelle `article_prices` heißt jetzt `article_versions`. Sie enthält zu jeder Version eines Artikels alle Daten: Name, Einheiten, Preis, Kategorie, Notiz usw. 
+- In `articles` stehen nur noch Lieferantin, Lagerstand, Typ und Löschdatum. Die aktuellen Daten eines Artikels stehen in seiner neuesten Version (`created_at`).
+- `order_articles` verweist mit `article_version_id` auf die Version, die in der Bestellung verwendet wurde. Die Spalten `article_id` und `article_price_id` gibt es nicht mehr.
+- Der *Inhalt* steht in `article_unit_ratios` und ersetzt die Spalte `unit_quantity`.
+- `price` ist immer pro Liefereinheit gespeichert.
+
+Beispiel: aktuelle Artikel einer Lieferantin mit Preis anzeigen (`123` durch die ID der Lieferantin ersetzen):
+
+```
+SELECT v.order_number, v.name, v.price
+FROM   `articles` a JOIN `article_versions` v ON v.article_id = a.id
+WHERE  a.supplier_id = 123 AND a.deleted_at IS NULL AND a.type IS NULL
+AND    v.created_at = (SELECT MAX(created_at) FROM `article_versions` WHERE article_id = a.id)
+ORDER  BY v.name;
+```
+
 # Benutzerdefinierte Felder (custom fields)
 
 Mit diesem Feature kannst du zusätzliche Felder für
@@ -214,7 +234,8 @@ Kopiere folgende SQL-Abfrage und füge sie ein:
 
 ```
 SELECT i.id, i.number, i.date, i.paid_on, i.amount
-FROM   `invoices` i LEFT OUTER JOIN `active_storage_attachments` a ON i.id = a.record_id
+FROM   `invoices` i LEFT OUTER JOIN `active_storage_attachments` a 
+       ON i.id = a.record_id AND a.record_type = 'Invoice'
 WHERE  a.record_id IS NULL
 ORDER  BY i.id DESC;
 ```

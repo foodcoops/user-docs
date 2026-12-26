@@ -140,6 +140,7 @@ Das Menü hat folgende Struktur. Erklärungen zu den Menupunkten sind über die 
     
       - Bestellen!
       - Meine Bestellungen
+      - *[Selbstbedienung](/de/documentation/usage/order#selbstbedienung) (falls in deiner Foodcoop aktiviert)*
       - *Abholtage (falls in deiner Foodcoop aktiviert)*
 
   - Links: Die Einträge in diesem Menü können von den Administratorinnen deiner Foodcoop beliebig gestaltet werden (siehe [Einstellungen > Links](/de/documentation/admin/settings#einstellungen-links).
@@ -168,9 +169,7 @@ Rechts oberhalb des Menüs (bei breitem Display) oder unterhalb des foodsoft Log
 
   - (Einen Link zur Homepage deiner Foodcoop)
 
-  - Hilfe
-
-  - Feedback
+  - Hilfe (falls in deiner Foodcoop aktiviert)
 
 
 

@@ -14,6 +14,7 @@ Was die Foodosft alles kann, wobei und wie sie eure Foodcoop unterstützen kann,
 
 
 - [Überblick](/de/documentation/admin/general)Funktionsüberblick, Navigation, technische Voraussetzungen, Installation und allgemeine Tipps
+- [Umstieg auf Foodsoft 5](/de/documentation/admin/foodsoft-5)Was sich gegenüber Foodsoft 4 ändert, und was nach dem Update zu tun ist
 - [Lieferantinnen, Artikel und Kategorien](/de/documentation/admin/suppliers)Verwaltung von Lieferantinnen und Artikeln
 - [Bestellungen](/de/documentation/admin/orders)Verwaltung von Bestellungen und Rechnungen
 - [Lager](/de/documentation/admin/storage)Verwalten des Foodcoop-Lagers und Produktinventars

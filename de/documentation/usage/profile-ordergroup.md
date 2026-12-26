@@ -91,7 +91,7 @@ Die Sprache auswählen, in der die Foodsoft angezeigt wird. Das ändert zwar die
 
 ## Privatsphäre
 
-Unter Privatsphäre kannst du selbst einstellen, ob deine Telefonnummer und Emailadresse für andere Mitglieder sichtbar sind. Wenn nicht aktiviert, sind sie nur für Foodsoft Administratorinnen sichtbar. 
+Unter Privatsphäre kannst du selbst einstellen, ob deine Telefonnummer und Emailadresse für andere Mitglieder sichtbar sind. Wenn nicht aktiviert, sind sie nur für Foodsoft Administratorinnen sichtbar. Ob sie bei neuen Benutzerinnen von Anfang an sichtbar sind, hängt von den [Einstellungen](/de/documentation/admin/settings#sonstiges) deiner Foodcoop ab.
 
 > Oft ist es praktisch, dass andere Mitglieder dich telefonisch erreichen können, z.B. wenn du beim Abholen etwas vergessen hast. Daher wär es gut, wenn du beides aktivierst.
 {.is-info}

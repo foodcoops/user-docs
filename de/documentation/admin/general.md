@@ -30,7 +30,7 @@ FC-Mitglied erstellt in der **Foodsoft mit der Funktion Abholtage Bestelllisten*
 5.  Donnerstag bis Freitag:
 Lieferantinnen liefern bestellte Artikel in den Lagerraum; FC-Mitglied nimmt über **Foodsoft** Bestellungen an und vermerkt **Abweichungen zwischen Bestellung und Lieferungen**
 6.  Freitag = **Abholtag**: 
-Mitglieder holen ihre bestellten Artikel im Lagerraum ab, die ausgedruckten Bestellliste helfen ihnen dabei,sich ihre Artikel zusammenzusuchen. Im Lagerraum liegen Papierlisten auf, wo die Mitglieder das von ihnen zurückgebrachte Pfand für Leergebinde eintragen, Abweichungen von ihrer Bestellung und dem, was sie bekommen haben, sowie das tatsächliche Gewicht bzw. der tatsächlich Preis bei Artikeln mit variierendem Gewicht. In Zukunft wird es anstelle der Papierlisten eine Foodsoft App geben, über die diese Informationen direkt in die Foodsoft eingegeben werden können.
+Mitglieder holen ihre bestellten Artikel im Lagerraum ab, die ausgedruckten Bestellliste helfen ihnen dabei,sich ihre Artikel zusammenzusuchen. Im Lagerraum liegen Papierlisten auf, wo die Mitglieder das von ihnen zurückgebrachte Pfand für Leergebinde eintragen, Abweichungen von ihrer Bestellung und dem, was sie bekommen haben, sowie das tatsächliche Gewicht bzw. der tatsächlich Preis bei Artikeln mit variierendem Gewicht. Alternativ können Mitglieder diese Informationen über die [Selbstbedienung](/de/documentation/usage/order#selbstbedienung) direkt in die Foodsoft eingeben.
 
 Parallel dazu laufen noch folgende Vorgänge ab:
 
@@ -109,7 +109,8 @@ Mit Administrationsrechten ist das Foodsoft Menü gegenüber den Standard-Rechte
 | Bestellungen | [Bestellverwaltung](/de/documentation/admin/orders) | Bestellungen | 
 | Artikel | Lieferantinnen |  | 
 | Artikel | Lager |  | 
-| Artikel | Kategorien |  | 
+| Artikel | [Kategorien](/de/documentation/admin/suppliers#kategorien) |  | 
+| Artikel | [Artikeleinheiten](/de/documentation/admin/suppliers#artikeleinheiten) | Artikeldatenbank | 
 | Finanzen | Übersicht | Finanzen | 
 | Finanzen | [Bankkonten](/de/documentation/admin/finances/bank-accounts) | Finanzen | 
 | Finanzen | [Konten verwalten](/de/documentation/admin/finances/accounts)| Finanzen | 
@@ -155,6 +156,7 @@ Wenn ihr dabei seid, eine Foodcoop neu zu gründen, könnt ihr in der [Demo-Inst
 
 ## Allgemeine Tipps
 
+- [Umstieg auf Foodsoft 5](/de/documentation/admin/foodsoft-5) Was sich gegenüber Foodsoft 4 ändert, und was nach dem Update zu tun ist
 - [Demoinstallationen der Foodsoft](/de/documentation/admin/foodsoft-demo) Hier kannst du die Foodsoft testen und etwas ausprobieren, ohne etwas in deiner eigenen Foodsoft kaputt zu machen 
 {.links-list}
 - [Begriffsklärungen](/de/documentation/admin/terms-definitions) Manche Begriffe in der Foodsoft haben spezielle oder auch mehrfache Bedeutungen

@@ -60,7 +60,7 @@ Mögliche Fehlerquellen:
 # Pfand in der Foodsoft
 
 ## Pfand Aufschlag bei Artikeln berücksichtegen
-Siehe [Lieferantinnen](/de/documentation/admin/suppliers) > Artikel anlegen/bearbeiten: Pfand für Artikel eingeben.
+Siehe [Lieferantinnen](/de/documentation/admin/suppliers) > Artikel anlegen/bearbeiten: Pfand für Artikel eingeben. Das Pfand gilt pro Liefereinheit, bei einer Kiste mit 6 Flaschen also für alle 6 Flaschen zusammen.
 Das Pfand wird in den Artikelpreis inkludiert, scheint beim Bestellen nicht extra ausgewiesen auf.
 
 ## Pfand bei Rechnungen von Lieferantinnen

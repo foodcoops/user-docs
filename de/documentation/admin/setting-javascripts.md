@@ -12,6 +12,9 @@ dateCreated: 2026-08-03T11:53:29.750Z
 
 Unter *Einstellungen > Layout > Fußzeile* kann ein Javascrip eingegeben werden. Dieses Skript wird bei jeder Seite ausgeführt und kann dann die Seite anpassen. 
 
+> Das Beispiel für die Notizen in der Bestellansicht wurde für Foodsoft 5 angepasst. Falls ihr eine ältere Fassung in der Fußzeile verwendet, müsst ihr sie nach dem Update ersetzen, sonst erscheint bei Artikeln ohne Notiz eine leere Klammer neben dem Namen.
+{.is-warning}
+
 ## Beispiele
 Hier ein paar Beispiele: 
 - QR-Code und Bezeichnung der Bank der Foodcoop im Zahlungsreferenzrechner anzeigen
@@ -161,9 +164,8 @@ const max_note_characters = 20; // bis zu dieser Zeichezahl bei Bezeichnung anh�
 if(href.includes("group_orders") && href.includes("?order_id=")) {
   document.querySelectorAll("tr.order-article").forEach(tr => {
     const name = tr.querySelector("td.name");
-    const pullLeft = tr.querySelector("div.pull-left");
-    const items = pullLeft.innerHTML.split("<br>");
-    let note = items[2].split(":").slice(1).join(":").trim();
+    const noteElement = tr.querySelector(".article-info .pull-left .text-wrap");
+    let note = noteElement ? noteElement.textContent.split(":").slice(1).join(":").trim() : "";
     if(note) {
         if(note.length > max_note_characters) {
             const noteRow = document.createElement('tr');

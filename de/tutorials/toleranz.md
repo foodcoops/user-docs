@@ -9,6 +9,10 @@ dateCreated: 2021-03-25T01:33:06.077Z
 ---
 
 # Tutorial - How to do Toleranzen
+
+> Die Bildschirmfotos stammen aus einer älteren Foodsoft-Version. In Foodsoft 5 sieht die Seite etwas anders aus, das Prinzip ist gleich geblieben. Neu ist, dass das Feld *Toleranz* nur bei Artikeln erscheint, die in Gebinden geliefert werden oder eine Mindestbestellmenge haben.
+{.is-info}
+
 Manche LieferantInnen liefern keine einzelnen Packungen, sondern nur ganze Gebinde an, die wir aber unter uns aufteilen können. Ähnlich ist es bei Waren, die lose in einer Großpackung bestellt werden, aus der sich dann jede Bestellgruppe ihre bestellte Menge herausschöpft. Durch die Bestellungen der Bestellgruppe wird die Gebindegröße wahrscheinlich nicht genau erreicht. Beispiel: 28 Packungen wurden bestellt, es gibt 10 Packungen je Gebinde – daher werden nur 2 Gebinde, also 20 Packungen bestellt und viele Bestellgruppen gehen leer aus. Wenn sich aber jemand bereit erklärt hätte, in so einem Fall 2 Packungen zusätzlich zu nehmen, könnten 30 (also 3 Gebinde) bestellt werden. Das man mit der Toleranz angeben: Wie viele Einheiten würde man zusätzlich maximal nehmen, damit die Anzahl aufgeht?
 
 **Achtung:** Es wird nicht angezeigt, wie viel einem die Toleranzmenge kosten würde - ihr werdet nicht daran gehindert so euer Konto zu überziehen. Passt auf, dass ihr spätestens bei der Abrechnung genug Guthaben auf eurem Konto habt!

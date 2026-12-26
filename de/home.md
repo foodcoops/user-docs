@@ -24,6 +24,9 @@ Diese schriftliche Dokumentation besteht aus mehreren Teilen. Zusätzlich gibt e
 {.is-success}
 
 
+> Diese Dokumentation beschreibt **Foodsoft 5**. Die Versionsnummer eurer Foodsoft findest du rechts unten auf jeder Seite. Was sich geändert hat, steht unter [Umstieg auf Foodsoft 5](/de/documentation/admin/foodsoft-5).
+{.is-info}
+
 ## Foodsoft Anwendung
 
 Wenn du neu in deiner Foodcoop bist, und die Foodsoft einfach mal zum Bestellen kennenlernen möchtest, bist du hier richtig. 
@@ -40,6 +43,7 @@ Wenn du neu in deiner Foodcoop bist, und die Foodsoft einfach mal zum Bestellen 
 Was die Foodosft alles kann, wobei und wie sie eure Foodcoop unterstützen kann, und wir ihr sie einrichten könnt. Auch im laufenden Betrieb der Foodcoop braucht die Foodsoft  Administratorinnen, die sich im Hintergrund darum kümmern, dass es regelmäßig etwas zu Bestellen gibt, Artikel in der Foodsoft aktuell sind, und auch die Bestellungen abgrechnet und die Rechnungen der Lieferantinnen bezahlt werden. 
 
 - [Überblick](/de/documentation/admin/general)Funktionsüberblick und Einsatzmöglichkeiten der Foodsoft
+- [Umstieg auf Foodsoft 5](/de/documentation/admin/foodsoft-5)Was sich gegenüber Foodsoft 4 ändert, und was nach dem Update zu tun ist
 - [Lieferantinnen, Artikeln und Kategorien](/de/documentation/admin/suppliers)Verwaltung von Lieferantinnen und Artikeln
 - [Bestellungen](/de/documentation/admin/orders)Verwaltung von Bestellungen und Rechnungen
 - [Lager](/de/documentation/admin/storage)Verwalten des Foodcoop-Lagers und Produktinventars
