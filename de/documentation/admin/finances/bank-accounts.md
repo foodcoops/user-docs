@@ -4,7 +4,7 @@ description: >-
   Automatisierte Erfassung von neuen und bestehenden Überweisungen (Menü:
   "Finanzen" > "Bankkonten")
 published: true
-date: '2026-12-26T10:34:15.993Z'
+date: '2026-10-24T14:48:21.180Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-20T23:17:42.160Z'
