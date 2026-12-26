@@ -2,7 +2,7 @@
 title: Bestellungen
 description: Überblick und Anleitungen zur Bestellung sowie Abholung
 published: true
-date: '2026-12-26T10:33:59.590Z'
+date: '2025-06-24T07:53:47.738Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-02T21:00:01.863Z'
