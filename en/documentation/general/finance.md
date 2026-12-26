@@ -2,7 +2,7 @@
 title: Finance
 description: ''
 published: true
-date: '2026-12-26T10:33:59.367Z'
+date: '2021-10-03T10:09:23.307Z'
 tags: []
 editor: markdown
 dateCreated: '2021-03-25T01:09:17.099Z'
