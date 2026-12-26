@@ -4,7 +4,7 @@ description: >-
   Automatisierte Erfassung von neuen und bestehenden Überweisungen (Menü:
   "Finanzen" > "Bankkonten")
 published: true
-date: '2026-10-24T14:48:21.180Z'
+date: '2026-12-26T10:34:15.993Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-20T23:17:42.160Z'
@@ -138,7 +138,7 @@ Diese Schritte müssen für jedes Bankkonto durchgeführt werden, wie im Folgend
 1. Abhängig vom gewählten Typ müssen dann die zusätzlichen Eingabefelder befüllt werden. Die einzelnen Felder sind unter https://bankproxy.github.io/connectors/ dokumentiert.
 1. Nach dem Klicken von *Create* werden die Credentials angezeigt. Den Teil neben *Authorization:* beginnend mit *Basic*, gefolgt von einem Leerzeichen und einer Zeichenkette aus Buchstaben, Zahlen und mit einem = am Ende (blau markierter Bereich im Bild), wird in der Foodsoft benötigt und kann gleich in die Zwischenablage kopiert werden.
 
-![admin_finances_bankproxy-admin.png](/uploads-de/admin_finances_bankproxy-admin.png)
+![admin_finances_bankproxy-admin.png](/uploads-de/admin-finances-bankproxy-admin.png)
 
 
 
@@ -348,7 +348,7 @@ Außerdem kann ein bestehender Finanzlink auch erweitert werden, um einer Rechnu
 
 Folgend Funktionen stehen unter *Finanzen > Bankkonten* in der Spalte *Finanzlink* über die Schaltfläche *Hinzufügen* (oder falls schon ein Link erstellt wurde, über den Link *Anzeigen*) zur Verfügung:
 
-![admin_finances_bank-accounts_neue-kontotransaktion0.png](/uploads-de/admin_finances_bank-accounts_neue-kontotransaktion0.png)
+![admin_finances_bank-accounts_neue-kontotransaktion0.png](/uploads-de/admin-finances-bank-accounts-neue-kontotransaktion0.png)
 
 ### Banktransaktion hinzufügen
 
@@ -362,9 +362,9 @@ Aus der Liste der Kontransaktionen eine auswählen. Der Aufbau der Liste kann et
 
 *Neu Kontotransaktion hinzufügen* (Unterfunktion von *Kontotransaktion hinzufügen*): es wird eine Foodsoft-Kontotransaktion und der Finanzlink dazu erstellt. Das geht wesentlich komfortabler, als zuerst eine Kontotransaktion zu erstellen, und sie dann im Finanzlink hinzuzufügen. Anwendung z.B. wenn eine Banküberweisung für Guthaben ohne oder mit fehlerhaftem Zahlungsreferenzcode vorliegt.
 
-![hadmin_finances_bank-accounts_neue-kontotransaktion1.png](/uploads-de/admin_finances_bank-accounts_neue-kontotransaktion1.png)
+![hadmin_finances_bank-accounts_neue-kontotransaktion1.png](/uploads-de/admin-finances-bank-accounts-neue-kontotransaktion1.png)
 
-![hadmin_finances_bank-accounts_neue-kontotransaktion2.png](/uploads-de/admin_finances_bank-accounts_neue-kontotransaktion2.png)
+![hadmin_finances_bank-accounts_neue-kontotransaktion2.png](/uploads-de/admin-finances-bank-accounts-neue-kontotransaktion2.png)
 
  Die Bestellgruppe wird wenn möglich aus dem IBAN vorausgewählt, falls es bereits vorher schonmal eine Zuordnung gab. Es können auch mehrere Transaktionen hintereinander z.B. für verschiedene Transaktionsklassen für Guthaben Bestellungen/Mitgliedsbeitrag erstellt werden, bei jeder weiteren Transaktion erscheint automatisch der noch nicht verbuchte Rest des Überweisungsbetrags.
 
