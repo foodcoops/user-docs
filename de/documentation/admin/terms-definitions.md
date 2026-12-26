@@ -1,11 +1,11 @@
 ---
 title: Begriffsklärungen
-description: Definitionen und Bedeutungen von Begriffen in der Foodsoft 
+description: Definitionen und Bedeutungen von Begriffen in der Foodsoft
 published: true
-date: 2022-10-30T19:55:12.464Z
-tags: 
+date: '2026-12-26T10:34:00.226Z'
+tags: []
 editor: markdown
-dateCreated: 2021-04-22T08:40:25.460Z
+dateCreated: '2021-04-22T08:40:25.460Z'
 ---
 
 # Begriffsklärungen
@@ -15,19 +15,8 @@ Manche Begriffe in der Foodsoft haben spezielle oder auch mehrfache Bedeutungen:
 [Bestellung](/de/documentation/admin/orders) (und dazugehörende Lieferung der Artikel) von [Lieferantin](/de/documentation/admin/suppliers) an Bestellgruppen 
 
 ## Mindestbestellmenge
-Bedeutungen:
-1. bei einer [Lieferantin](/de/documentation/admin/suppliers#mindestbestellmenge): Geldbetrag für eine gesamte Bestellung
-2. bei einem [Artikel](/de/documentation/admin/suppliers#mindestbestellmenge-des-artikels): Menge, die von diesem Artikel mindestens bestellt werden muss
-
-Zu 1.: 
+Eine Mindestbestellmenge kann für eine [Lieferantin](/de/documentation/admin/suppliers) als Geldbetrag für eine gesamte Bestellung (nicht für einzelne Artikel) festgelegt werden. 
 Beim Anlegen einer [Bestellung](/de/documentation/admin/orders) kann als Aktion ausgewählt werden, dass die Bestellliste nur dann per E-Mail an die Lieferantin geschickt wird, wenn die Mindestbestellmenge erreicht worden ist. Die Bestellerinnen sollten dann allerdings noch verständigt werden, dass die Bestellung nicht zustandgekommen ist, und mit *Lieferung in Empfang nehmen*  alle erhaltenen Mengen auf Null gesetzt werden, damit den Bestellerinnen beim Abrechnen nichts abgebucht wird. 
-
-## Einheiten
-Jeder [Artikel](/de/documentation/admin/suppliers#einheiten-überblick) kann mehrere Einheiten haben:
-- **Liefereinheit** (*Bestellbar von Lieferantin in*): Einheit, in der die Foodcoop bestellt, z.B. Kiste
-- **Inhalt**: was in einer Liefereinheit enthalten ist, z.B. 6 Gläser (Gebindegröße)
-- **Einheit für Mitglieder** (*Für Mitglieder bestellbar in*): z.B. 1 Glas
-- **Abrechnungseinheit** (*Wird abgerechnet nach*): Einheit, in der die Lieferung kontrolliert und abgerechnet wird
 
 ## Lieferung 
 Bedeutungen:
