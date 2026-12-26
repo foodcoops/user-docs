@@ -1,11 +1,11 @@
 ---
 title: Lager
-description: Verwalten des Foodcoop-Lagers und Produktinventars (Menü: "Artikel" > "Lager")
+description: 'Verwalten des Foodcoop-Lagers und Produktinventars (Menü: "Artikel" > "Lager")'
 published: true
-date: 2025-08-14T22:47:05.083Z
-tags: 
+date: '2026-12-26T10:33:59.763Z'
+tags: []
 editor: markdown
-dateCreated: 2021-04-20T21:55:48.199Z
+dateCreated: '2021-04-20T21:55:48.199Z'
 ---
 
 # Lager Funktionsweise
@@ -105,14 +105,11 @@ Unter **Artikel > Lager** auf die Bezeichnung eines Artikels klicken, um zur Det
 
 ### Artikel Bearbeiten
 
-Nur Lieferantin, Name, Einheit, Inhalt, Kategorie und Notiz können bearbeitet werden. Preis, Mwst und Pfand können nicht bearbeitet werden, dazu muss eine Kopie des Artikels angelegt werden. Der Artikel muss einen anderen Namen haben. Dazu kann z.B. im neuen Artikel Jahr und Monat in der Form 2025-08 hinzugefügt werden, damit klar ist, welcher der aktuelle ist. 
+Nur Name, Einheit, Kategorie und Notiz können bearbeitet werden. Preis, Mwst und Pfand können nicht bearbeitet werden, dazu muss eine Kopie des Artikels angelegt werden. Der Artikel muss einen anderen Namen haben. Dazu kann z.B. im neuen Artikel Jahr und Monat in der Form 2025-08 hinzugefügt werden, damit klar ist, welcher der aktuelle ist. 
 > Der Lagerstand eines Artikels kann ebenfalls nicht bearbeitet werden, aber durch eine **Inventur** angepassst werden. 
 {.is-info}
 
 
-
-> Bei Lagerartikeln gibt es nur eine einzige Einheit: Lagerstand, Preis und Bestellungen der Mitglieder beziehen sich immer auf die unter *Bestellbar von Lieferantin in* gewählte Einheit. Wenn Mitglieder einzelne Gläser aus dem Lager bestellen sollen, wähle daher `Glas` und nicht `Kiste`. Achte darauf besonders, wenn du einen Artikel der Lieferantin als Lagerartikel übernimmst, und passe Preis und Pfand an.
-{.is-warning}
 
 ### Verlauf des Lagerbestands
 
@@ -233,3 +230,4 @@ Lagerstand Inventurliste = “Verfügbar” aus Lagerliste
 > Inventurbilanz als Geldbetrag anzeigen:
 > [*https://github.com/foodcoops/foodsoft/issues/856*](https://github.com/foodcoops/foodsoft/issues/856)
 {.is-danger}
+
