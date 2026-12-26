@@ -2,7 +2,7 @@
 title: Erste Schritte
 description: Foodsoft Installation und Entwicklung
 published: true
-date: '2026-12-26T10:34:00.397Z'
+date: '2025-09-14T11:42:54.428Z'
 tags: []
 editor: markdown
 dateCreated: '2021-10-01T12:20:11.258Z'
