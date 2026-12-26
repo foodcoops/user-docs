@@ -2,7 +2,7 @@
 title: Structure
 description: ''
 published: true
-date: '2026-12-26T10:33:59.182Z'
+date: '2021-10-01T13:44:35.481Z'
 tags: []
 editor: markdown
 dateCreated: '2021-03-21T11:40:28.872Z'
