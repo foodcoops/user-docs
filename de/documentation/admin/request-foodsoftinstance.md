@@ -2,10 +2,10 @@
 title: Foodsoft Server
 description: Wie eure Foodcoop eine eigene Foodsoft-Instanz auf vorhandenen Servern bekommt
 published: true
-date: 2021-11-28T10:55:01.536Z
-tags: 
+date: '2026-12-26T10:34:00.331Z'
+tags: []
 editor: markdown
-dateCreated: 2021-05-10T12:15:44.957Z
+dateCreated: '2021-05-10T12:15:44.957Z'
 ---
 
 
@@ -20,3 +20,4 @@ Eine eigene Foodosoft Instanz am [IG Foodcoops](https://foodcoops.at/)-Server di
 
 # Anderswo
 Eine Übersicht über bestehende Hosting-Plattformen für die Foodsoft findest du unter http://foodcoops.net/foodsoft-hosting/
+
