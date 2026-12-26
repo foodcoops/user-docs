@@ -1,11 +1,13 @@
 ---
 title: Mitmachen
-description: Beschreibung der Funktionen zur Koordination und transparenten Aufgabenverteilung 
+description: >-
+  Beschreibung der Funktionen zur Koordination und transparenten
+  Aufgabenverteilung
 published: true
-date: 2021-11-30T15:07:24.414Z
-tags: 
+date: '2026-12-26T10:33:59.648Z'
+tags: []
 editor: markdown
-dateCreated: 2021-04-02T21:06:37.853Z
+dateCreated: '2021-04-02T21:06:37.853Z'
 ---
 
 Foodcoops funktionieren meist nur durch die freiwillige und untentgeltliche Mitarbeit ihrer Mitglieder. Einige dieser Arbeiten, wie z.B. Bestellungen zu organisieren und abzurechnen, sind essentiell, damit die Foodcoop überhaupt funktionieren kann. Im Sinne der Fairness, und damit sich niemand überfordert fühlt, es es wichtig, dass auch du deinen Beitrag leistest. Hier findest du Infos, wie die Foodsoft deine Foodcoop bei der Aufgaben-"Fairteilung" unterstützen kann. 
@@ -154,4 +156,5 @@ Quelle: "https://github.com/foodcoops/foodsoft/wiki/%C3%84pfel-u.-Birnen"
 * dazu können Bestellgruppen manuell von der Sperre ausgenommen werden. (Siehe Administration)"
     
 Quelle: "https://github.com/foodcoops/foodsoft/wiki/%C3%84pfel-u.-Birnen"
+
 
