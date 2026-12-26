@@ -2,7 +2,7 @@
 title: 'How to do: Toleranzen'
 description: Verwaltung der Toleranzen bei Mindestbestellmengen
 published: true
-date: '2026-12-26T10:34:16.071Z'
+date: '2021-10-03T11:11:04.888Z'
 tags: []
 editor: markdown
 dateCreated: '2021-03-25T01:33:06.077Z'
