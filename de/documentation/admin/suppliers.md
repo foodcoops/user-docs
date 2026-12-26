@@ -1,11 +1,11 @@
 ---
 title: Lieferantinnen und Artikel
-description: Verwaltung von Lieferantinnen, Artikeln, Einheiten und Kategorien (Foodsoft-Menü "Artikel")
+description: Verwaltung von Lieferantinnen und Artikeln (Foodsoft-Menü "Artikel")
 published: true
-date: 2026-04-12T00:23:13.540Z
-tags: 
+date: '2026-12-26T10:33:59.729Z'
+tags: []
 editor: markdown
-dateCreated: 2021-04-20T21:50:56.992Z
+dateCreated: '2021-04-20T21:50:56.992Z'
 ---
 
 In der Foodsoft werden ProduzentInnen und LieferantInnen generell als „Lieferantin“ oder „Lieferanten“ bezeichnet, und Produkte als "Artikel". Übergreifend über Lieferantinnen können Artikeln Kategorien (z.B. Gemüse, Saft, Obst, ...) zugeordnet werden.
@@ -76,21 +76,8 @@ Dieses Feld kann auf zwei Arten benutzt werden:
 {.is-success}
 
 
-> Eine Mindestmenge für einen einzelnen Artikel kannst du direkt [beim Artikel](#mindestbestellmenge-des-artikels) eingeben.
+> Eine automatische Mindest-Stückzahl nicht möglich, daher in Geldwert umrechnen bzw. mit Lieferantin stattdessen Euro-Wert vereinbaren. 
 {.is-info}
-
-### Synchronisierungsquelle und Synchronisierungsmethode
-
-Damit übernimmst du die Artikel aus einer anderen Quelle, statt sie selbst einzugeben, siehe [Artikel teilen und synchronisieren](#artikel-teilen-und-synchronisieren).
-
-### Bestellmethode und Bestell-URL
-
-Legt fest, wie die Foodsoft Bestellungen an die Lieferantin schickt. Standard ist **E-Mail**. 
-
-Ist das Plugin *B85* installiert, gibt es zusätzlich **FTP (BNN/B85)** für Großhändler, die dieses Bestellformat annehmen. Dann erscheint auch das Feld *Bestell-URL*, in das du die FTP-Adresse mit Zugangsdaten einträgst, z.B. `ftp://benutzer:passwort@example.org`.
-
-> Für FTP (BNN/B85) braucht jeder bestellte Artikel eine Bestellnummer mit höchstens 13 Zeichen und eine Gebindegröße unter *Inhalt*. Gebindegröße und Bestellmenge müssen unter 10.000 liegen. Die Bestellmethode lässt sich nur ändern, solange bei der Lieferantin keine Bestellung läuft.
-{.is-warning}
 
 
 
@@ -117,16 +104,12 @@ Jeder Artikel in der Foodsoft, hat folgende Variablen/Felder, notwendige sind mi
 
 * ***Artikel ist verfügbar?** (Ja/Nein)
 * ***Name** (Text, frei wählbar)
-* ***Bestellbar von Lieferantin in** (Einheit aus der Liste oder eigener Text)
-* **Inhalt** (Zahl und Einheit, auch mehrstufig)
-* **Mindestbestellmenge** (Zahl)
-* ***Wird abgerechnet nach** (Einheit)
-* ***Für Mitglieder bestellbar in** (Zahl und Einheit)
-* ***Nettopreis** (Zahl) pro Preiseinheit und **MwSt** (Prozent) 
-* ***Pfand** (Zahl) pro Liefereinheit
-* **Endpreis** (wird berechnet)
+* ***Einheit** (Text, frei wählbar)
 * **Notiz** (Text, frei wählbar)
 * ***Kategorie** (Name erstellter Kategorie)
+* ***Nettopreis** (Kommazahl mit ".") und **MWSt** (Prozent) 
+* ***Pfand** (Kommazahl mit ".")
+* **Endpreis** (Kommazahl mit ".")
 * **Herkunft** (Text)
 * **Produzent** (Text)
 * **Bestellnummer** (Text)
@@ -142,84 +125,53 @@ Falls Artikel nicht verfügbar ist, z.B. weil außerhalb der Saison, Häckchen e
 
 Der Name des Artikels muss aus 4 bis 60 Zeichen bestehen.
 
-> Es dürfen bei einer Lieferantin **nicht zwei Artikel mit dem selben Namen** vorkommen. Wenn es z.B. den selben Artikel in unterschiedlichen Größen gibt, muss der Name indivuell verschieden sein, beispielsweise „Roggen klein“ für 1 kg, Roggen groß“ für 5 kg. Ausnahme: Werden alle Artikel der Lieferantin [synchronisiert](#artikel-teilen-und-synchronisieren), sind gleiche Namen bei unterschiedlichen Einheiten erlaubt.
+> Es dürfen bei einer Lieferantin **nicht zwei Artikel mit dem selben Namen** vorkommen. Wenn es z.B. den selben Artikel in unterschiedlichen Größen gibt, muss der Name indivuell verschieden sein, beispielsweise „Roggen klein“ für 1 kg, Roggen groß“ für 5 kg
 {.is-warning}
 
 
-### Einheiten: Überblick
+### Einheit und Gebinde
 
-Bei jedem Artikel legst du getrennt fest, 
-- in welcher Einheit die Foodcoop **bei der Lieferantin** bestellt, 
-- was darin **enthalten** ist, 
-- in welchen Schritten die **Mitglieder** bestellen, 
-- und nach welcher Einheit **abgerechnet** wird. 
+Unter Einheit gibt es zwei Felder: `Gebindegröße` x `Einheit`
 
-Die Foodsoft rechnet zwischen diesen Einheiten um. Felder, bei denen es nichts auszuwählen gibt, blendet sie aus.
+Die **Bezeichnung der Einheit** kann frei gewählt werden und muss aus  1 bis 15 Zeichen bestehen, z.B.:
+- `500 g`
+- `1 L`
+- `Flasche`
+- `Packung`
+- `Stück`
 
-| Beispiel | Bestellbar von Lieferantin in | Inhalt | Wird abgerechnet nach | Für Mitglieder bestellbar in | Nettopreis pro |
-|---|---|---|---|---|---|
-| Äpfel, lose | Kilogramm | -- | Kilogramm | 0,5 × Kilogramm | Kilogramm |
-| Nudeln, 500-g-Packung | Packung | 500 Gramm | Packung | 1 × Packung | Packung |
-| Joghurt, Kiste mit 6 Gläsern | Kiste | 6 Glas | Glas | 1 × Glas | Glas |
-| Saft, Karton mit 6 Flaschen zu 1 Liter | Karton | 6 Flasche, je 1 Liter | Flasche | 1 × Flasche | Flasche |
-| Krautkopf, ca. 2 kg, Preis nach Gewicht | Stück | 2 Kilogramm | Kilogramm | 1 × Stück | Kilogramm |
 
-> Nicht alle Einheiten sind von Anfang an auswählbar. *Karton* zum Beispiel musst du zuerst unter [Artikeleinheiten](#artikeleinheiten) hinzufügen.
-{.is-info}
+Bestellmengen erfolgen immer in Einser-Schritten der Einheit.
 
-> Die Bildschirmfotos der Artikelfelder in Foodsoft 5 müssen hier noch ergänzt werden.
+Die Zahl vor der Einheit ist die Mindestmenge bzw. **Gebindegröße**. Sie bestimmt, wieviel Einheiten mindestens bestellt werden müssen, z.B. 6 Gläser in einem Karton, wenn nur ganze Kartons bestellt werden können. Wenn Einheiten einzeln bestellt werden können, 1 eintragen.
+
+> Hier fehlt ein Beschreibung bzw. Link darauf für Mindestmengen und Toleranzen, Einstellungen dazu, was passiert in welchem Fall, wie werden die Artikel aufgeteilt?
 {.is-danger}
 
-### Bestellbar von Lieferantin in (Liefereinheit)
 
-Die Einheit, in der die Foodcoop bei der Lieferantin bestellt, z.B. Kiste, Karton, Stück oder Kilogramm. Welche Einheiten zur Auswahl stehen, legst du unter [Artikel > Artikeleinheiten](#artikeleinheiten) fest.
+![prod-artikel-mindestbestellmenge.png](/uploads-de/admin_suppliers_prod-artikel-mindestbestellmenge.png)
 
-Mit *Benutzerdefiniert* kannst du stattdessen einen eigenen Text mit 1 bis 15 Zeichen eingeben. 
-
-> Verwende wenn möglich eine Einheit aus der Liste. Nur damit kann die Foodsoft umrechnen, z.B. von Gramm in Kilogramm. Erkennt sie in deinem Text eine bekannte Einheit oder eine Zahl, zeigt sie ein Warnsymbol an.
+> Die Einheit, rechts der Markierung, gibt die Mengen an, in der Bestellt werden kann.
+>
+> **Beispiel (entspricht Bild oben)**
+> 
+> Mindestbestellmenge 6 Einheiten je 500g, Bestelleinheiten jeweils 500g KG:
+> 
+> "Links"  -> 6
+> 
+> "Rechts" -> 500g
 {.is-info}
 
-### Inhalt (Gebindegröße)
-
-Mit *Inhalt hinzufügen* gibst du an, was in einer Liefereinheit enthalten ist, z.B. `6` `Glas` bei einer Kiste. Das entspricht der bisherigen Gebindegröße.
-
-Du kannst mehrere Zeilen anlegen. Jede bezieht sich auf die Einheit der Zeile darüber: ein Karton enthält 6 Flaschen, eine Flasche enthält 1 Liter.
-
-Kann alles einzeln bestellt werden, brauchst du keinen Inhalt anzugeben. Bei Packungen ist er trotzdem nützlich, weil die Mitglieder dann beim Bestellen die Menge sehen, z.B. „Packung (500 g)“.
-
-Was passiert, wenn die Bestellungen der Mitglieder kein volles Gebinde ergeben, ist unter [Gebindegrößen und Toleranz](/de/documentation/usage/order#gebindegrößen-und-toleranz) beschrieben.
-
-> Ist die Liefereinheit eine Gewichts- oder Volumeneinheit wie Kilogramm oder Liter, gibt es kein Gebinde: Die Foodsoft bestellt genau die Summe, die die Mitglieder bestellt haben, z.B. 7,5 kg. 
-{.is-info}
-
-### Mindestbestellmenge des Artikels
-
-Optional. Wird diese Menge von allen Bestellgruppen gemeinsam (inklusive Toleranz) nicht erreicht, wird der Artikel nicht bestellt. Bei Stückeinheiten sind nur ganze Zahlen möglich.
-
-> Laut Eingabemaske bezieht sich die Zahl auf die Liefereinheit. Beim Bestellen wird sie in Foodsoft 5.0.0-rc1 aber mit der Menge in der *Einheit für Mitglieder* verglichen. Sind die beiden Einheiten verschieden (z.B. Kiste und Glas), prüfe das Ergebnis mit einer Testbestellung.
-{.is-warning}
-
-### Wird abgerechnet nach
-
-Die Einheit, in der ihr die Lieferung kontrolliert und abrechnet. Sie wird beim [In-Empfang-Nehmen](/de/documentation/admin/orders#bestellungen-in-empfang-nehmen) und beim Abrechnen verwendet. Das Feld erscheint nur, wenn mehrere Einheiten möglich sind.
-
-Das ist vor allem für Artikel mit schwankendem Gewicht praktisch: Krautköpfe werden pro Stück bestellt, aber nach Kilogramm abgerechnet.
-
-### Für Mitglieder bestellbar in
-
-Menge und Einheit, in der Mitglieder bestellen können. Die Menge ist die Schrittweite: `0,5` × `Kilogramm` bedeutet, dass 0,5 kg, 1 kg, 1,5 kg usw. bestellt werden können.
 
 ### Notiz
 
-Wird beim Bestellen in den Artikeldetails angezeigt, die am unteren Bildschirmrand erscheinen (maximal 255 Zeichen).
+Wird in der Bestellansicht ... angezeigt (Screenshot)
 
 ### Kategorie
 
 Hier kannst du eine der angelegten Artikel-Kategorien (siehe eigener Abschnitt unten) auswählen. Falls keine geeignete Kategore verfügbar ist, wähle irgendeine aus, speichere den Artikel, erstelle die Kategorie, bearbeite den Artikel und wähle die neu erstellte Kategorie aus.
 
 ### Nettopreis und Mehrwertsteuer
-
-Neben dem Nettopreis wählst du aus, **worauf er sich bezieht**, z.B. pro Glas, pro Kiste oder pro Kilogramm. So kannst du den Preis genau so übernehmen, wie er in der Preisliste steht. Die Foodsoft rechnet ihn auf die anderen Einheiten um.
 
 Grundsätzlich gibt es zwei Möglichkeiten, Preise einzugeben:
 1. als Bruttopreis: Nettopreis = Preis inkl. Mehrwertsteuer in Kombination mit 0 % Mehrwertsteuer 
@@ -246,9 +198,6 @@ Welche der beiden Varianten du auswählst, bleibt dir überlassen. Am einfachste
 
 ### Pfand
 
-> Das Pfand gilt immer **pro Liefereinheit**, auch wenn sich der Nettopreis auf eine andere Einheit bezieht. Bei einer Kiste mit 6 Flaschen zu je 0,50 € Pfand gibst du also `3.00` ein.
-{.is-warning}
-
 [Pfand](/de/documentation/admin/finances/deposits) wird im Bestellpreis inkludiert, und ist für Bestellerinnen nicht separat einsehbar. Daher ist es empfehlenswert, es bei der Artikelbezeichnung dazuzuschreiben, z.B.: **Joghurt im Glas (inkl. 50 ct Pfand)**. 
 
 > Mehr dazu, wie Pfand ein einer Foodcoop gehandhabt werde kann unter [Pfand](/de/documentation/admin/finances/deposits).
@@ -267,11 +216,10 @@ Welche der beiden Varianten du auswählst, bleibt dir überlassen. Am einfachste
 
 ### Endpreis
 
-Der Endpreis wird aus den anderen Feldern berechnet und **pro Liefereinheit** angezeigt, z.B. pro Kiste. Beim Bestellen sehen die Mitglieder den Preis umgerechnet auf ihre Einheit, z.B. pro Glas. Dieser Preis wird beim Abrechnen den Foodsoft-Konten abgebucht.
+Der Endpreis wird beim Bestellen in der Foodsoft angezeigt und beim
+Abrechnen der Bestellungen den Foodsoft-Konten abgebucht.
 
-**Endpreis = (Nettopreis pro Liefereinheit + Pfand) \* (100% + MwSt) \* (100% + Foodcoop Marge)** 
-
-Die *Foodcoop Marge* wird in den [Einstellungen](/de/documentation/admin/settings#finanzen-1) festgelegt und ist nur relevant, wenn ihr dort einen Wert eingetragen habt.
+**Endpreis = (Nettowert + Pfand) \* (100% + Mwst)** 
 
 > Wenn ein Nettopreis und eine Mwst \> 0 eingegeben wird, muss also auch das Pfand als Nettopreis eingegeben werden, weil es auch mit der Mwst beaufschlagt wird. Falls nur der Bruttopfandwert bekannt ist, kann der Nettowert berechnet werden über 
 > 
@@ -295,7 +243,7 @@ Kann von Lieferantin übernommen, selbst gewählt oder auch leer gelassen werden
 > Tipp: wenn Bestellnummern selbst gewählt werden, ist es gut, mit der Nummerierung nicht bei 1, sondern z.B. bei 1000 anzufangen, um  in den Bestelllisten, die an die Lieferantin gehen, Verwechslungen mit der Stückzahl zu reduzieren. Alternativ kann auch eine eindeutige Abkürzung gewählt werden wie zum Beispiel `Zg` für Zwiebel gelb und `Zr` für Zwiebel rot.
 {.is-info}
 
-> Bestellnummern sind wichtig, damit die Foodsoft beim [Importieren](#artikel-importieren) und [Synchronisieren](#artikel-teilen-und-synchronisieren) bestehende Artikel wiedererkennt. Beim Synchronisieren werden Artikel ohne Bestellnummer ignoriert.
+> Beim wiederholten Importieren von Artikellisten funktioniert es nur mit Artikelnummern, dass bestehende Artikel durch die hochgeladene neue Liste ersetzt bzw. aktualisiert werden. Ohne Artikelnummern müssen alle Artikel gelöscht werden vor dem erneuten Hochladen. 
 {.is-warning}
 
 
@@ -308,10 +256,10 @@ Kann von Lieferantin übernommen, selbst gewählt oder auch leer gelassen werden
 1. "Neuer Artikel" anklicken
 1. Weitere Infos siehe "Artikel bearbeiten"
 
-> Bildschirmfoto für Foodsoft 5 fehlt noch.
-{.is-danger}
+![neuer-artikel-1.png](/uploads-de/admin_suppliers_neuer-artikel-1.png)
 
-Eventuell musst du nach unten scrollen, um die unteren Eingabefelder sichtbar zu machen.
+Mit dem Scrollbalken rechts nach unten scrollen, um die unteren Eingabefelder sichtbar zu machen:
+![neuer-artikel-2.png](/uploads-de/admin_suppliers_neuer-artikel-2.png)
 
 > Wenn du ins Dunkle außerhalb des Eingabefeldes klickst, bewirkt es das gleiche wie wenn du auf "Schließen" drückst, und alle Änderungen sind verloren.
 {.is-warning}
@@ -328,31 +276,14 @@ Eventuell musst du nach unten scrollen, um die unteren Eingabefelder sichtbar zu
 1. in der entsprechenden Zeile direkt auf "Artikel" 
 1. In der Zeile des Artikels "Bearbeiten" anklicken
 
-Mit **Alle bearbeiten** oberhalb der Artikelliste kannst du alle Artikel der Lieferantin in einer Tabelle bearbeiten. Mit **Kopieren** legst du einen ähnlichen Artikel an.
-
-> Bildschirmfoto für Foodsoft 5 fehlt noch.
-{.is-danger}
+![prod-artikel-bearbeiten.png](/uploads-de/admin_suppliers_prod-artikel-bearbeiten.png)
 
 
 ## Artikel aktualisieren
 
 Artikeldetails wie Preis, Bezeichnung, Menge können sich im Lauf der Zeit ändern. Hier wird beschrieben, wie diese Anpassungen durchgeführt werden können, und wie sich diese Änderungen auf bereits abgeschlossene oder laufende, noch offene Bestellungen auswirken.
 
-Die Foodsoft speichert von jedem Artikel **Versionen**. Bearbeitest du einen Artikel, gilt für *alle* Felder (Name, Einheiten, Preis, Notiz usw.):
-
-| Bestellung | Auswirkung der Änderung |
-|---|---|
-| beendet, in Empfang genommen oder abgerechnet | keine, die Bestellung behält die bisherigen Daten |
-| laufend (offen) | wird sofort übernommen |
-| zukünftig | wird übernommen |
-
-> Bis Foodsoft 4 wurde nur der Preis getrennt gespeichert. Änderungen an Name oder Einheit haben damals auch alte Bestellungen verändert. Das ist mit Foodsoft 5 behoben.
-{.is-success}
-
-> Vorsicht beim Ändern von Einheiten, solange eine Bestellung läuft: Die bereits bestellten Zahlen bleiben gleich, beziehen sich dann aber auf die neue Einheit.
-{.is-warning}
-
-- **Manuelle Aktualisierung durch Bearbeiten** einzelner oder aller Artikel wie oben beschrieben. Soll sich ein Preis nur für eine bereits beendete Bestellung ändern, geht das [beim Abrechnen](/de/documentation/admin/orders#artikeleigenschaften-anpassen).
+- **Manuelle Aktualisierung durch Bearbeiten** einzelner oder aller Artikel: außer beim Preis wirken sich alle Änderungen auf alle Bestellungen aus, also auch auf aktuelle offene sowie bereits geschlossene oder abgerechnete Bestellungen (siehe [*https://github.com/foodcoops/foodsoft/issues/850*](https://github.com/foodcoops/foodsoft/issues/850)). Die Änderung eines Preises wirkt sich nur auf offene Bestellungen aus. Sobald eine Bestellung beendet wird, wird für jeden Artikel der Preis extra gespeichert, den der Artikel zu diesem Zeitpunkt hat. 
 
 - **Bestehenden Artikel aus laufender Bestellung herausnehmen (nicht mehr verfügbar)**: *entweder*
      1. zuerst unter *Bestellungen > Bestellverwaltung > Bestellung ... bearbeiten* die laufende Bestellung bearbeiten, beim Artikel dort das Häkchen weg klicken und dann *Bestellung aktualisieren*. Falls der Artikel bereits bestellt wurde, erscheint ein Warnhinweis, *Warnung ignorieren* anwählen und erneut auf *Bestellung aktualisieren*; die Bestellungen der Bestellgruppen für diesen Artikel werden damit gelöscht! Dann erst unter *Artikel > Lieferanten/Artikel > Lieferantin > Artikel* den Artikel bearbeiten und als nicht nicht verfügbar markieren. Bei umgekehrter Reihenfolge der Schritte scheint der Artikel beim Bearbeiten der laufenden Bestellung nicht mehr auf und kann dadurch nicht entfernt werden, obwohl er in der Bestellansicht noch vorhanden ist. *Oder:*
@@ -361,114 +292,38 @@ Die Foodsoft speichert von jedem Artikel **Versionen**. Bearbeitest du einen Art
 - **Neuen Artikel in laufende Bestellung aufnehmen:** Unter *Artikel > Lieferanten/Artikel > Lieferantin > Artikel* den Artikel neu anlegen, dann unter *Bestellungen > Bestellverwaltung > Bestellung ... bearbeiten* die laufende Bestellung bearbeiten, beim neu hinzugefügten Artikel das Häkchen anklicken und schließlich *Bestellung aktualisieren*.
 
 
-- Wenn sich ein Artikel für zukünftige Bestellungen ändern soll, eine **laufende Bestellung aber unverändert bleiben** muss, warte mit der Änderung bis zum Ende der Bestellung, oder lege eine **Kopie des Artikels** an. Original und Kopie müssen unterschiedliche Bezeichnungen haben, z.B. `Äpfel` und `Äpfel ab JJJJ-MM-DD`.
+- Wenn es nötig ist, einen Artikel für eine laufende oder bevorstehende Bestellung zu aktualisieren, aber die Artikel von abgeschlossenen oder anderen laufenden Bestellungen nicht beeinflusst werden sollen, kann eine **Kopie des Artikels** angelegt werden. Original und Kopie müssen unterschiedliche Bezeichnungen haben. Deshalb z.B. 
+     - vor dem Anlegen der Kopie die Bezeichung ändern von z.B. `Äpfel` auf `Äpfel bis JJJJ-MM-DD` (`JJJJ-MM-DD` ist das aktuelle Datum) und in der frisch angelegten Kopie das `bis JJJJ-MM-DD` wieder herauslöschen. Vorteil: der aktuelle Artikel heißt gleich wie gewohnt; Nachteil: für Bestellerinnen ist anhand der Artikelbezeichnung nicht auf den ersten Blick erkennbar, dass sich etwas geändert hat. Oder:
+     - nach dem Anlegen der Kopie die Bezeichung der Kopie ändern von z.B. `Äpfel` auf `Äpfel ab JJJJ-MM-DD neuer Preis`, wobei `JJJJ-MM-DD`  das aktuelle Datum ist. Vorteil: für Bestellerinnen ist ersichtlich, dass sich etwas geändert hat, und was; Nachteil: diese Info ist nach einiger Zeit überflüssig.
 
-- Alternativ können Artikel auch durch **Hochladen einer aktualisierten Import-Liste** aktualisiert werden, siehe [Artikel importieren](#artikel-importieren), oder durch [Synchronisieren](#artikel-teilen-und-synchronisieren).
+- Alternativ können Artikel auch durch **Hochladen einer aktualisierten Import-Liste** aktualisiert werden. Dazu ist es erforderlich, jedem Artikel eine Bestellnummer (order nummer) zuzuweisen. Das können einfach fortlaufende Zahlen sein (1, 2, 3, …), falls die Lieferantin keine Artikelnummern vergibt. Ohne Bestellnummern kann die Foodsoft die Artikel der hochgeladenen nicht den bestehenden zuordnen. Die Artikeldaten von bereits abgeschlosssenen Bestellungen wie Name, Einheit usw. werden dabei auch verändert, mit Ausnahme der Artikelpreise, was z.B. im Fall der Änderung der Einheit zu einer verfälschten Darstellung alter Bestellungen führt, siehe oben erwähnter Github Issue. 
+
+- Eine weitere Möglichkeit, insbesondere wenn keine Bestellnummern vergeben wurden, ist es, **Artikel zu löschen, und dann die Artikel neu hochzuladen**. Das geht jedoch nur, solange keine Bestellung offen ist. Die Daten von bereits abgeschlossenen oder abgerechneten Bestellungen (Artikelname, Einheit, Preis, …) werden dabei nicht verändert. Das mag in bestimmten Fällen auch so erwünscht sein.
 
 ## Artikel importieren
 
-*Artikel \> Lieferanten/Artikel \> Artikel \> Artikel hochladen*
+*Artikel \> Lieferanten \> Artikel \> Artikel hochladen*
 
-> Der Spaltenaufbau hat sich mit Foodsoft 5 geändert. **Listen aus Foodsoft 4 können nicht mehr unverändert importiert werden.** Auch die Bedeutung der ersten Spalte ist neu, siehe unten.
-{.is-warning}
+Vorhandene Preisliste im Excel-Format (oder ähnlich) importieren:
 
-Am einfachsten ist es, die vorhandenen Artikel mit *Artikel herunterladen* zu [exportieren](#artikel-exportieren), die Datei zu bearbeiten und wieder hochzuladen. Hat die Lieferantin noch keine Artikel, kopierst du die Kopfzeile aus der Mustertabelle auf der Seite *Artikel hochladen*.
+1. Preisliste in Tabellenprogramm (Excel, LibreOffice oder OpenOffice) öffnen
+2. Erste Zeile markieren (am linken Rand auf Zeilennummer 1 klicken) und mit Strg-Plus eine Zeile einfügen 
+3. Foodsoft Artikel \> Lieferanten \> Artikel \> Artikel hochladen: Mustertabelle Kopfzeile kopieren und in die leere erste Zeile der Tabelle einfügen mit Strg+Alt+V (Excel) bzw. Strg+Gross(Shift)+V unformatierten Text einfügen
+4. Spalten der original-Preisliste so umordnen, dass sie zur Kopfzeileder Mustertabelle aus der Foodsoft passen. Dazu Spalteninhalt ab der zweiten Zeile markieren und mit Strg+Alt an die richtige Position ziehen.
+5. Artikelkategorien: Angelegte Kategorien siehe Foodsoft \> Artikel \> Kategorien. Bezeichnungen der Kategorien dürfen keine Leerstellen am Ende haben (passiert wenn aus Foodsoft in Tabelle kopiert). Die Kategorien werden mit den Kategorienamen und ggf. den Schlagwörtern abgeglichen, [mehr Infos dazu hier](/de/documentation/admin/suppliers#beschreibung).
+6. Optional fortlaufende Bestellnummern vergeben, falls vom Lieferant keine Artikelnummern vorgesehen sind. Bestellnummern sind notwendig, wenn die Liste später aktualisiert und erneut hochgeladen wird, damit die aktualisierten den bestehenden Artikeln zugeordnet werden können. Bei den Bestelllisten, die die Foodsoft für die Lieferantin erstellt, wird die Bestellnummer in der ersten Spalte angezeigt. Um die Gefahr einer Verwechslung mit der Stückzahl in der zweiten Spalte zu reduzieren, können die Bestellnummern z.B. 1001, 1002, … sein.
+7. Tabelle speichern und in Foodsoft importieren
 
-### Dateiformat
+> Beim Importieren einer .ods Datei aus LibreOffice wird die Kategorie nicht importiert, wenn die Datei aber im .xls Format gespeichert wird, klappt es (Mirko 2022-01).
+{.is-danger}
 
-- Excel (`.xls`, `.xlsx`), OpenOffice/LibreOffice (`.ods`) oder CSV (Trennzeichen `;`, Kodierung UTF-8)
-- Nur das erste Tabellenblatt wird gelesen.
-- Die erste Zeile ist die Kopfzeile und wird nicht importiert. Zeilen ohne Name werden übersprungen.
-- Die Spalten müssen genau diese Reihenfolge haben:
-
-| Nr. | Spalte | Inhalt |
-|---|---|---|
-| 1 | verf. | `Ja` = verfügbar. Alles andere, auch ein leeres Feld, bedeutet **nicht verfügbar** |
-| 2 | Bestellnummer | siehe [Zuordnung](#zuordnung-zu-bestehenden-artikeln) |
-| 3 | Name | |
-| 4 | von Lieferantin bestellbar in (Einheit) | z.B. `Kiste` |
-| 5 | Benutzerdefinierte Einheit | nur wenn Spalte 4 leer ist |
-| 6 | Inhalt | z.B. `6 Flasche, 1 Liter` |
-| 7 | Mindestbestellmenge | darf leer sein |
-| 8 | abgerechnet nach (Einheit) | |
-| 9 | für Mitglieder bestellbar in (Menge) | z.B. `1` oder `0.5` |
-| 10 | für Mitglieder bestellbar in (Einheit) | |
-| 11 | Nettopreis | bezogen auf Spalte 12 |
-| 12 | pro (Preiseinheit) | |
-| 13 | MwSt | leer = Standardwert aus den Einstellungen |
-| 14 | Pfand | pro Liefereinheit (Spalte 4) |
-| 15 | Notiz | |
-| 16 | Kategorie | siehe [Beschreibung der Kategorie](#beschreibung) |
-| 17 | Herkunft | |
-| 18 | Produzent | |
-| 19 | (Adresse der Foodsoft) | nur in exportierten Dateien, enthält die Foodsoft-ID |
-
-- **Einheiten** müssen genau so geschrieben sein, wie sie in der Foodsoft heißen, also `Kilogramm` statt `kg` und `Flasche` statt `Flaschen`. Bei einer unbekannten Einheit bricht der Import mit einer Fehlermeldung ab.
-- Es gelten die Namen in der **Sprache deines Profils**, auch für das `Ja` in der ersten Spalte.
-- Beim **Inhalt** werden mehrere Stufen mit Beistrich und Leerzeichen getrennt. Dezimalzahlen brauchen hier einen Punkt: `1.5 Liter`.
-
-> In CSV-Dateien muss der Preis mit **Dezimalpunkt** geschrieben sein (`4.35`). Bei `4,35` wird alles ab dem Beistrich abgeschnitten, der Preis ist dann 4,00 €. Stellt dein Tabellenprogramm auf Beistrich um, speichere als `.ods` oder `.xlsx`.
-{.is-warning}
-
-### Ablauf
-
-1. Datei wie oben beschrieben vorbereiten 
-2. *Artikel hochladen*, Datei auswählen und bei Bedarf Optionen anhaken:
-   - **Nicht verfügbare Artikel löschen**: Artikel, bei denen in Spalte 1 nicht `Ja` steht, werden aus der Artikelliste gelöscht. Ohne diese Option werden sie als nicht verfügbar übernommen.
-   - **Artikel löschen, die nicht in der hochgeladenen Datei sind**
-   - **Einheitenmigration erneut freischalten**: nur nach dem [Umstieg von Foodsoft 4](/de/documentation/admin/foodsoft-5) relevant
-3. *Datei hochladen*
-4. Die Foodsoft zeigt, welche Artikel gelöscht, geändert oder neu angelegt werden. Bei geänderten Artikeln stehen die alten Werte in Grau darüber, Abweichungen sind gelb markiert. Hier kannst du noch korrigieren. Über das Zahnrad neben der Einheit erreichst du Inhalt, Abrechnungseinheit und Einheit für Mitglieder.
-5. Mit der Schaltfläche am Ende der Seite übernehmen
-
-> Der Text auf der Seite *Artikel hochladen* sagt in 5.0.0-rc1 noch, dass ein `x` in der ersten Spalte Artikel entfernt. Das stimmt nicht mehr.
-{.is-info}
-
-### Zuordnung zu bestehenden Artikeln
-
-- Eine Datei, die aus **derselben Foodsoft** exportiert wurde, enthält in der letzten Spalte die Foodsoft-ID. Die Artikel werden damit eindeutig erkannt, auch ohne Bestellnummer und auch wenn sich die Bestellnummer ändert. Lass diese Spalte samt Überschrift unverändert.
-- In allen anderen Dateien erfolgt die Zuordnung über die **Bestellnummer**. Ohne Bestellnummer können vorhandene Artikel ohne Nummer nicht richtig zugeordnet werden.
-
-Vergibt die Lieferantin keine Artikelnummern, kannst du fortlaufende Nummern verwenden, am besten beginnend mit 1001, um in den Bestelllisten Verwechslungen mit der Stückzahl zu vermeiden.
 
 ## Artikel exportieren
 
-Mit *Artikel herunterladen* werden alle Artikel der Lieferantin in eine [Textdatei im CSV Format](/de/documentation/admin/lists) gespeichert. Sie hat denselben Spaltenaufbau wie beim [Import](#dateiformat) und kann bearbeitet und wieder hochgeladen werden, auch bei einer anderen Lieferantin oder in der Foodsoft einer anderen Foodcoop.
+Alle Artikel der Produzentin werden in eine [Textdatei im CSV Format](/de/documentation/admin/lists) gespeichert, können bei Bedarf mit einem Tabellenprogramm wie Excel oder Calc (LibreOffice) bearbeitet und mit der Import Funktion auch wieder bei einer anderen Produzentin oder in der Foodsoft einer anderen Foodcoop importiert werden.
 
-## Artikel teilen und synchronisieren
+Wird die CSV Datei in einer deutschen Office Version bearbeitet, kann es sein, dass Dezimaltrenner Punkt durch Komma ersetzt wird, was beim Einlesen der CSV Datei nicht akzeptiert wird. Abhilfe: im ODS-Format speichern.
 
-Foodcoops können Artikellisten direkt miteinander teilen. Eine Foodcoop pflegt die Artikel einer Lieferantin, die anderen übernehmen sie. Das ersetzt die frühere externe Datenbank *sharedlists*.
-
-### Artikel mit anderen teilen
-
-1. *Artikel > Lieferanten/Artikel > Name der Lieferantin* 
-2. **Teilen** anklicken. Es erscheint ein Link, den du durch Anklicken in die Zwischenablage kopierst.
-3. Link an die anderen Foodcoops weitergeben
-
-> Wer den Link kennt, kann alle Artikel dieser Lieferantin mit Preisen ohne Anmeldung abrufen. Mit *Nicht mehr teilen* wird der Link ungültig. Beim nächsten Teilen entsteht ein neuer Link, den du wieder verschicken musst.
-{.is-warning}
-
-> Achte darauf, dass alle geteilten Artikel eine Bestellnummer haben. Ohne Bestellnummer werden sie von den anderen Foodcoops nicht übernommen.
-{.is-info}
-
-### Artikel von anderen übernehmen
-
-Lieferantin bearbeiten und folgende Felder ausfüllen:
-
-- **Synchronisierungsquelle**: der erhaltene Link. Möglich sind auch `ftp://`-Adressen, unter denen Dateien im passenden JSON-Format liegen.
-- **Synchronisierungsmethode**:
-  - *Alle Artikel (neue sind verfügbar)*
-  - *Alle Artikel (neue sind nicht verfügbar)*: du schaltest neue Artikel selbst frei
-  - *Artikel zum Import auswählen*: du suchst einzelne Artikel aus, sinnvoll bei großen Sortimenten
-- **Synchronisation automatisch ausführen (täglich)**: gleicht jede Nacht um 3 Uhr (Serverzeit) ab
-
-Danach gibt es in der Artikelliste die Schaltfläche **Synchronisieren**. Die Foodsoft zeigt alle Änderungen vor dem Übernehmen an, wie beim [Import](#ablauf). Bei der Methode *Artikel zum Import auswählen* findest du über **Suchen/Importieren** neue Artikel. *Synchronisieren* aktualisiert dann nur jene, die du schon übernommen hast.
-
-> - Bei der automatischen Synchronisation werden Änderungen **ohne Rückfrage** übernommen, auch in laufende Bestellungen.
-> - In 5.0.0-rc1 legt die automatische Synchronisation auch bei der Methode *Artikel zum Import auswählen* alle Artikel der Quelle an (als nicht verfügbar). Verwende sie daher nur mit den Methoden *Alle Artikel*.
-> - Artikel, die es in der Quelle nicht mehr gibt, werden bei euch nicht gelöscht.
-> - Mit den Methoden *Alle Artikel* können manuell höchstens 200 Artikel synchronisiert werden. Die Grenze kann in der Konfiguration am Server geändert werden.
-{.is-warning}
 
 ## Artikel löschen
 
@@ -480,25 +335,15 @@ Danach gibt es in der Artikelliste die Schaltfläche **Synchronisieren**. Die Fo
 {.is-warning}
 
 
-Bei abgeschlossenen oder abgerechneten Bestellungen bleiben die Artikeldaten erhalten, auch wenn der entsprechende Artikel gelöscht wird.
+Bei abgeschlossenen oder abgerechneten Bestellungen bleiben die angezeigten Artikeldaten wie Name, Einheit, Preis erhalten, auch wenn der entsprechende Artikel gelöscht wird. Die anderen Details gehen allerdings verloren.
 
 ### Alle Artikel einer Lieferantin löschen
-Die Anzahl der angezeigten Artikel erhöhen, sodass alle angezeigt werden, am Ende der Liste „alle auswählen“, rechts daneben "Artikel löschen". 
+Aie Anzahl der angezeigten Artikel erhöhen, sodass alle angezeigt werden, am Ende der Liste „alle auswählen“, rechts daneben "Artikel löschen". 
 > Es werden nur jene Artikel ausgewählt und gelöscht, die in der aktuellen Ansicht sichtbar sind.
 {.is-warning}
 
-# Artikeleinheiten
 
-*Artikel > Artikeleinheiten* (Berechtigung *Artikeldatenbank* erforderlich)
 
-Hier legst du fest, welche Einheiten beim Bearbeiten von Artikeln zur Auswahl stehen. Die gebräuchlichsten sind bereits vorhanden, z.B. Kilogramm, Gramm, Liter, Stück, Packung, Flasche, Glas, Kiste und Bund.
-
-- **Einheit hinzufügen**: Namen oder Einheitenzeichen im Suchfeld eingeben und bei der gewünschten Einheit *Hinzufügen* anklicken. Ohne Suchbegriff werden nur die bereits hinzugefügten Einheiten angezeigt.
-- **Nur empfohlene**: Ist das Häkchen gesetzt, werden nur Einheiten mit deutscher Übersetzung gefunden.
-- **Einheit entfernen**: *Entfernen* anklicken. Artikel, die diese Einheit bereits verwenden, bleiben unverändert.
-
-> Die Einheiten stammen aus einer internationalen Liste der Vereinten Nationen (UNECE). Eigene Einheiten kannst du hier nicht anlegen. Verwende dafür beim Artikel die Auswahl *Benutzerdefiniert*.
-{.is-info}
 
 # Kategorien
 
@@ -607,4 +452,5 @@ Hier kannst du Name und Beschreibung einer Kategorie anpassen. Die interne Zuord
 > 
 > Die betreffenden Artikel müssen erst herausgesucht und entweder gelöscht oder anderen Kategorien zugewiesen werden, danach lässt sich die Kategorie löschen.
 {.is-warning}
+
 
