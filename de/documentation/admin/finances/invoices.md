@@ -1,11 +1,13 @@
 ---
 title: Rechnungen
-description: Rechnungen von Lieferantinnen digital ablegen, mit Bestellungen verknüpfen und Bezahlstatus
+description: >-
+  Rechnungen von Lieferantinnen digital ablegen, mit Bestellungen verknüpfen und
+  Bezahlstatus
 published: true
-date: 2025-11-04T06:32:51.796Z
-tags: 
+date: '2026-12-26T10:33:59.975Z'
+tags: []
 editor: markdown
-dateCreated: 2021-04-20T23:05:17.349Z
+dateCreated: '2021-04-20T23:05:17.349Z'
 ---
 
 Die Funktion “Rechnung” dient dazu, Rechnungen von Produzentinnen in die Foodsoft zu übertragen (sozusagen eine digitale Kopie der Rechnung anzulegen), und sie mit den entsprechenden Lieferungen und Bestellungen zu verknüpfen. Das ermöglicht es,
@@ -15,7 +17,7 @@ Die Funktion “Rechnung” dient dazu, Rechnungen von Produzentinnen in die Foo
 
 Die Rechnungen der Produzentinnen können dabei in Papierform oder digital als PDF oder JPG vorliegen. Rechnungen scheinen in der Foodsoft zunächst in der Liste der *unbezahlten Rechnungen* auf, und werden als bezahlt markiert, sobald ein entsprechender Zahlungsausgang am Foodsoft-Bankkonto auftritt, wenn das [Bankkonto mit der Foodsoft verknüpft](/de/documentation/admin/finances/bank-accounts) ist. Dadurch wird es möglich, dass mehrere Personen in der Foodcoop Rechnungen vorbereiten, und z.B. eine Person mit Bankzugang dadurch weniger Aufwand beim Einzahlen der Rechnungen hat. Gleichzeitig ist in der Foodsoft jederzeit für alle Beteiligten (Berechtigung *Finanzen*) ersichtlich, welche Rechnungen noch zu bezahlen sind.
 
-> Rechnungen können auch direkt aus der Foodsoft heraus bezahlt werden, wenn die Bankanbindung das unterstützt, siehe [Rechnungen bezahlen](#rechnungen-bezahlen).
+> Weiters ist eine Funktion in der Testphase, dass Rechnungen aus der Foodsoft heraus bezahlt werden können, indem sich die Foodsoft mit dem Bankkonto verbindet und einen Zahlunsgauftrag anlegt. 
 {.is-info}
 
 
@@ -185,8 +187,16 @@ Pfandgutschrift des Produzenten Brutto (inkl. Mwst) **als positiven Wert** eintr
 
 ## Anhang
 
-Foto der Papierrechnung (JPEG oder PNG) oder PDF-Rechnungsdatei hochladen. Du kannst mehrere Dateien auswählen, z.B. wenn die Rechnung aus mehreren Seiten besteht oder es zusätzlich eine Gutschrift gibt.
+Foto der Papierrechnung im JPEG Format oder PDF-Rechnungsdatei hochladen. Es kann nur eine Datei pro Rechnung hochgeladen werden. 
 
+Falls die Rechnung aus mehreren Seiten bzw. Dokumenten besteht, müssen diese vorher zu einer Datei zusammengfügt werden. Tipps für Programme, mit denen das geht:
+- PDF-Dateien 
+  - https://pdfsam.org/
+- JPEG-Bilder 
+  - alle Seiten auf einmal fotografieren
+  - im Bildbetrachter mehrer Bilder in eine PDF-Datei drucken (Drucker *in Datei drucken* auswählen)
+  - https://imagemagick.org/ Kommandozeilenbefehl Beispiel für Zusammenfügen von 3 Bildern nebeneinander (3x1) in Originalgröße (100%): `montage -geometry 100% -tile 3x1 img1.jpg img2.jpg img3.jpg merged.jpg`
+    
 > Auf Smartphones oder Tablets kann oft direkt die Kamera das Geräts ausgewählt und eine Foto der Rechnung aufgenommen und hochgeladen werden. 
 {.is-info}
 
@@ -214,15 +224,19 @@ Wenn die Rechnung extra ausgewiesene Transportkosten enthält, können diese auf
 
 
 ## Abweichender Betrag
-Wenn ein anderer Betrag als jener auf der Rechnung zu bezahlen ist, dann soll dieser abweichende Betrag unter *Betrag* eingegeben werden. Das kann z.B. vorkommen, wenn der Lieferantin in der Rechnung ein Fehler passiert ist, und es zusätzlich zur Rechnung eine Gutschrift gibt. Dann sollten sowohl Rechnung als auch Gutschrift im Anhang zur Rechnung hochgeladen werden.
+Wenn ein anderer Betrag als jener auf der Rechnung zu bezahlen ist, dann soll dieser abweichende Betrag unter *Betrag* eingegeben werden. Das kann z.B. vorkommen, wenn der Lieferantin in der Rechnung ein Fehler passiert ist, und es zusätzlich zur Rechnung eine Gutschrift gibt. Dann sollten Sowohl Rechnung als auch Gutschrift im Anhang zur Rechnung hochgeladen werden.
 
+> Siehe oben bei *Rechnung anlegen > Anhang* wie mehrere Dateien zu einer verbunden werden können.
+{.is-info}
 
 ## Mehrteilige Rechnung
 Wenn für eine Bestellung mehrere Rechnungen ausgestellt werden, ist es sinnvoll, in der Foodsoft nur eine gemeinsame Rechnung anzulegen. 
 - Bei *Rechnungsnummer* werden dann alle Nummern der einzelnen Rechnungen eingetragen (z.B. `20210045, 20210046`), 
 - bei *Betrag* die Summe der Rechnungen, 
-- bei *Anhang* alle Einzelrechnungen
+- bei *Anhang* die in einer gemeinsamen Datei vereinten Einzelrechnungen 
 
+> Siehe oben bei *Rechnung anlegen > Anhang* wie mehrere Dateien zu einer verbunden werden können.
+{.is-info}
 
 ## Zahlung per Einzieher (SEPA Lastschrift)
 
@@ -265,8 +279,8 @@ Um eine bereits angelegte Rechnung zu bearbeiten: zunächst wie oben beschrieben
 {.is-warning}
 
 
-> Bereits hochgeladene Anhänge werden beim Bearbeiten angezeigt und können dort einzeln gelöscht werden. Neu ausgewählte Dateien kommen zu den vorhandenen dazu.
-{.is-info}
+> Wenn bereits ein Anhang hochgeladen wurde, ist dieser in der *Bearbeiten*-Ansicht nicht sichtbar, sondern nur in der Anzeige-Ansicht (siehe oben). Wenn du den Anhang unverändert lassen möchtest, brauchst du hier den Anhang nicht nochmal hochladen. Nur wenn du den bereits hochgeladenen Anhang durch einen anderen ersetzen möchtest, wähle hier den neuen Anhang aus.
+{.is-warning}
 
 
 
@@ -380,7 +394,7 @@ Beispiel:
 
 Für die Bezahlung von Rechnungen gibt es folgende Möglichkeiten:
 - **Manuelle Überweisung per E-Banking** durch Foodcoop Mitglied mit Bankzugang. Die Daten für die Überweisung (Empfängerin, IBAN, Betrag, Verwendungszweck: Rechnungsnummer(n)) können aus der Foodsoft von der Übersicht *Finanzen > Rechnungen > unbezahlte Rechnungen* bzw. *Finanzen > Übersicht > Unbezahlte Rechnungen > alle anzeigen* kopiert werden.
-- **Überweisung aus der Foodsoft über die Bankanbindung**, siehe [nächster Abschnitt](#über-die-bankanbindung-bezahlen).
+- **Automatisierte Überweisung durch die Foodsoft über die Bankanbindung**: Wenn die Foodsoft mit dem Bankkonto verknüpft ist, macht die Foodsoft das automatisch, siehe [Bankkonto](/de/documentation/admin/finances/bank-accounts).
 - **Per Einzieher**: manche Lieferantinnen ziehen die Rechnungsbeträge selbst vom Foodcoop Bankkonto ab.
 
 Sobald eine Rechnung bezahlt ist, sollte sich auch in der Foodsoft als bezahlt gekennzeichnet werden, indem  bei *bezahlt am* das Datum der Bezahlung eingetragen wird, wenn sie tatsächlich bezahlt wurden (z.B. indem im Ebanking eine Überweisung durchgeführt wurde). Wenn die Foodsoft [mit dem Bankkonto verknüpft ist](/de/documentation/admin/finances/bank-accounts), geschieht dies automatisch beim nächsten Import der Bankdaten.
@@ -388,27 +402,6 @@ Sobald eine Rechnung bezahlt ist, sollte sich auch in der Foodsoft als bezahlt g
 > Bezahlte Rechnungen scheinen nicht mehr unter *Finanzen > Rechnungen > unbezahlte Rechnungen* und *Finanzen > Übersicht > unbezahlte Rechnungen* auf.
 {.is-success}
 
-
-## Über die Bankanbindung bezahlen
-
-Voraussetzungen:
-- Die Foodsoft ist [mit dem Bankkonto verknüpft](/de/documentation/admin/finances/bank-accounts), und die Bankanbindung unterstützt das Bezahlen.
-- Unter *Administration > Finanzen* ist bei der Kategorie der Lieferantin dieses Bankkonto ausgewählt.
-- Bei der Lieferantin ist die IBAN eingetragen.
-
-Ablauf:
-1. *Finanzen > Rechnungen > unbezahlte Rechnungen*
-2. Rechnungen anhaken. Es können nur Rechnungen gemeinsam bezahlt werden, die über dieselbe Bankanbindung laufen.
-3. *Ausgewählte Rechnungen bezahlen* anklicken
-4. Du wirst zur Bank weitergeleitet und gibst dort die Überweisungen frei.
-
-- Als Verwendungszweck wird die Rechnungsnummer verwendet.
-- Durchgeführt wird am nächsten Tag, am Wochenende am darauffolgenden Montag. Feiertage werden nicht berücksichtigt.
-- Bereits bezahlte Rechnungen werden nicht nochmals überwiesen.
-- Kommt die Meldung, dass eine Zahlung bereits auf dem Weg zur Bank ist, hast du dieselben Rechnungen gerade erst abgeschickt. Schau zuerst im E-Banking nach, ob die Überweisung angekommen ist. Nach 15 Minuten kannst du es erneut versuchen.
-
-> Als bezahlt markiert werden die Rechnungen erst, wenn die Überweisung mit den Bankdaten importiert und zugeordnet wurde.
-{.is-info}
 
 # Rechnungen exportieren
 
@@ -424,5 +417,6 @@ Es werden für alle bisher angelegten Rechnungen (neueste zuerst) folgende Daten
 
 > Falls die Tabelle rechts abgeschnitten ist, kannst du den Zoom-Faktor in deinem Browser verkleinern, oft geht das mit Strg-Minus (Ctrl-Minus).
 {.is-info}
+
 
 
