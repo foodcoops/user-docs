@@ -2,7 +2,7 @@
 title: Foodsoft Administration
 description: Überblicksseite
 published: true
-date: '2026-12-26T10:34:00.284Z'
+date: '2021-10-03T08:40:20.067Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-22T10:45:20.515Z'
