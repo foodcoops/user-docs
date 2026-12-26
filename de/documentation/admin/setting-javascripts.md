@@ -2,7 +2,7 @@
 title: Javascripts zur Anpassung von Foodsoft-Seiten
 description: ''
 published: true
-date: '2026-12-26T10:34:00.645Z'
+date: '2026-08-03T11:59:32.838Z'
 tags: []
 editor: markdown
 dateCreated: '2026-08-03T11:53:29.750Z'
