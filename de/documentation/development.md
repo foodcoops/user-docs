@@ -2,7 +2,7 @@
 title: Foodsoft Entwicklung
 description: Hinweise und Anleitungen zur kooperativen Weiterentwicklung der Foodsoft
 published: true
-date: '2026-12-26T10:34:00.571Z'
+date: '2021-11-30T15:11:10.230Z'
 tags: []
 editor: markdown
 dateCreated: '2021-11-30T14:32:32.449Z'
