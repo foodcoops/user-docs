@@ -4,7 +4,7 @@ description: >-
   Erklärung des eigenen Foodsoft-Kontos und -Bestellgruppe, persönliche
   Einstellungen, Zahlungsreferenzrechner
 published: true
-date: '2025-12-16T16:47:09.542Z'
+date: '2026-12-26T10:34:16.100Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-02T20:58:16.893Z'
@@ -12,7 +12,7 @@ dateCreated: '2021-04-02T20:58:16.893Z'
 
 Hier findest du erklärt, was die Einträge im Menü mit deinem Namen für eine Funktion haben, mit denen du dein Profil und deine persönlichen Einstellungen bearbeiten kannst, dein Foodsoft-Konto anschauen kannst und (falls in deiner Foodcoop aktiviert) zum Guthaben Aufladen den Zahlungsreferenz-Rechner verwenden kannst:
 
-![usage_profile-ordergroup_meine-bestellgruppe2.png](/uploads-de/usage_profile-ordergroup_meine-bestellgruppe2.png)
+![usage_profile-ordergroup_meine-bestellgruppe2.png](/uploads-de/usage-profile-ordergroup-meine-bestellgruppe2.png)
 
 Zunächst jedoch wollen wir dir erklären, was Foodsoft-Benutzerinnen und Bestellgruppen eigentlich sind.
 
@@ -27,7 +27,7 @@ Jede Foodsoft-Benutzerin (Account) verfügt über ein eigenes Profil mit den fol
 
 Bestellt wird gemeinsam innerhalb einer Bestellgruppe, in der sich mehrere Foodsoft-Benutzerinnen befinden können (Familie, WG, etc.). Oft besteht deine Bestellgruppe aber auch nur aus einem Mitglied, meist mit der selben oder ähnlichen Bezeichnung wie deine Benutzerin (im Beispiel: Franz). 
 
-![bestellgruppen.png](/uploads-de/usage_profile-ordergroup_bestellgruppen.png =400x)
+![bestellgruppen.png](/uploads-de/usage-profile-ordergroup-bestellgruppen.png =400x)
 
 
 Eine Bestellgruppe besteht aus einem oder mehreren Benutzerinnne, die sich ein gemeinsames Foodsoftkonto mit gemeinsamen Guthaben und gemeinsamen Bestellungen teilen. Wenn ihr euch die bestellten Artikel und die jeweligen Kosten dafür untereinander aufteilen wollt, müsst ihr selbst über eure Bestellungen Buch führen und eure Kostenanteile berechnen. Die Foodsoft berücksichtigt immer nur, wieviel ihr in der Bestellgruppe insgesamt bestellt habt.
@@ -49,12 +49,12 @@ Eine Bestellgruppe besteht aus einem oder mehreren Benutzerinnne, die sich ein g
 
 Um dein Profil zu bearbeiten, klicke im Menü rechts-oben auf deinen Namen und "Profil bearbeiten": 
 
-![meine-bestellgruppe2.png](/uploads-de/usage_profile-ordergroup_meine-bestellgruppe2.png)
+![meine-bestellgruppe2.png](/uploads-de/usage-profile-ordergroup-meine-bestellgruppe2.png)
 
 
 Hier kannst du nun folgende Daten eingeben bzw. Einstellungen vornehmen. Wenn du fertig bist, schließe mit "Speichern" ganz unten ab.
 
-![profildaten1.png](/uploads-de/usage_profile-ordergroup_profildaten1.png)
+![profildaten1.png](/uploads-de/usage-profile-ordergroup-profildaten1.png)
 
 ## Vor- und Nachname
 
@@ -120,7 +120,7 @@ Unter Profil bearbeiten findst du rechts eine Auflistung aller Mitglieder deiner
 > Es kann sein, das neue Mitglieder durch eure Foodsoft-Administration freigegeben werden müssen (Option "Einladungen deaktivieren", siehe [Einstellungen](/de/documentation/admin/settings)). Wende dich bitte dazu an die Foodsoft-Administratorinnen deiner Foodcoop.
 {.is-warning}
 
-![profildaten2.png](/uploads-de/usage_profile-ordergroup_profildaten2.png)
+![profildaten2.png](/uploads-de/usage-profile-ordergroup-profildaten2.png)
 
 ## Mitglieder aus Bestellgruppe entfernen
 
@@ -143,7 +143,7 @@ Falls du Mitglied in Arbeitsgruppen bist (nur Administratorinnen können dich zu
 
 Um dir Infos zu deiner Bestellgruppe anzusehen, klicke im Menü rechts-oben auf deinen Namen und "Meine Bestellgruppe": 
 
-![usage_profile-ordergroup_meine-bestellgruppe2.png](/uploads-de/usage_profile-ordergroup_meine-bestellgruppe2.png)
+![usage_profile-ordergroup_meine-bestellgruppe2.png](/uploads-de/usage-profile-ordergroup-meine-bestellgruppe2.png)
 
 ## Kontostand und Mitglieder
 
@@ -191,19 +191,19 @@ Wenn es in deiner Foodcoop eingerichtet ist, kannst du für Überweisungen für 
 
 Du findest den **Zahlungsreferenz-Rechner** im **Dropdownmenü deines Profilnamens**: 
 
-![usage_profile-ordergroup_meine-bestellgruppe2.png](/uploads-de/usage_profile-ordergroup_meine-bestellgruppe2.png)
+![usage_profile-ordergroup_meine-bestellgruppe2.png](/uploads-de/usage-profile-ordergroup-meine-bestellgruppe2.png)
 
 ## Anwendung
 
 Je nachdem, welche Zwecke für Überweisungen deine Foodcoop vorgesehen hat, siehst du hier pro Zweck eine Zeile mit einem Betrag-Feld. Im folgenden Beispiel gibt es die Möglichkeit, Beträge für Bestellguthaben und Mitgliedsbeitrag zu überweisen:
 
-![usage_profile-ordergroup_zr-rechner1.png](/uploads-de/usage_profile-ordergroup_zr-rechner1.png)
+![usage_profile-ordergroup_zr-rechner1.png](/uploads-de/usage-profile-ordergroup-zr-rechner1.png)
 
 Tippe in das Betrag-Feld und gib den gewünschten Betrag ein. Die *Pfeil nach oben/unten Knöpfe* rechts vom Eingabefeld erhöhen bzw. erniedrigen den Betrag mit jedem Mal Drücken um einen Cent. Die Betrag-Felder für Zwecke, die du nicht benötigst, lässt du am besten leer. Du kannst aber auch in einer Überweisung gleichzeitig mehre Zwecke eintragen und die Summe der einzelnen Beträge überweisen. 
 
 Unter den Zwecken und Betragsfeldern siehst du den **Gesamtbetrag**, die **Zahlungsreferenz** und die **IBAN**, die du bei deiner E-Banking Überweisung eingibst. Je nachdem wie deine Bank es benannt hat, gibst du die Zahlunsgreferenz z.B. unter "Zahlungsreferenz" oder "Verwendungszweck" ein. In diesem Beispiel erkennt das E-Banking automatisch, ob es sich um eine Zahlungsreferenz oder einen Verwendungszweck handelt, und das Feld heißt "Betreff":
 
-![usage_profile-ordergroup_zr-rechner2.png](/uploads-de/usage_profile-ordergroup_zr-rechner2.png)
+![usage_profile-ordergroup_zr-rechner2.png](/uploads-de/usage-profile-ordergroup-zr-rechner2.png)
 
 > Es ist nicht notwendig, zusätzlich zur Zahlungsreferenz noch weitere Informationen anzuführen, aber es ist möglich, solange der zusätzliche Text durch ein Leerzeichen von der Zahlungsreferenz getrennt ist.
 {.is-info}
