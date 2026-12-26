@@ -2,7 +2,7 @@
 title: Datenbank - phpMyAdmin
 description: Welche verstecken Features der Zugriff auf die Foodsoft-Datenbank bietet
 published: true
-date: '2026-12-26T10:34:16.394Z'
+date: '2026-06-05T18:38:01.083Z'
 tags: []
 editor: markdown
 dateCreated: '2023-04-09T02:10:13.914Z'
