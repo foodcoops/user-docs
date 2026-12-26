@@ -4,7 +4,7 @@ description: >-
   Funktionen zum Verteilen und gemeinsamen Bearbeiten von Informationen sowie
   Dokumenten
 published: true
-date: '2021-11-30T15:09:42.768Z'
+date: '2026-12-26T10:34:16.167Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-02T21:12:37.149Z'
@@ -74,9 +74,9 @@ Wiki Seiten bestehen nur aus Text, aber es gibt spezielle Textzeichenanordnungen
 > Tipp: Verwende Überschriften und Listen mit Links, um auf der Startseite ein Art Inhaltsverzeichnis des Wikis zu erzeugen.
 {.is-info}
 
-![usage_sharedocuments_wiki_example1_source.png](/uploads-de/usage_sharedocuments_wiki_example1_source.png)
+![usage_sharedocuments_wiki_example1_source.png](/uploads-de/usage-sharedocuments-wiki-example1-source.png)
 Wird angezeigt als:
-![usage_sharedocuments_wiki_example1_result.png](/uploads-de/usage_sharedocuments_wiki_example1_result.png)
+![usage_sharedocuments_wiki_example1_result.png](/uploads-de/usage-sharedocuments-wiki-example1-result.png)
 
 
 
