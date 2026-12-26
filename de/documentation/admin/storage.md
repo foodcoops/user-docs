@@ -2,7 +2,7 @@
 title: Lager
 description: 'Verwalten des Foodcoop-Lagers und Produktinventars (Menü: "Artikel" > "Lager")'
 published: true
-date: '2026-12-26T10:33:59.763Z'
+date: '2025-08-14T22:47:08.036Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-20T21:55:48.199Z'
