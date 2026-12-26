@@ -4,7 +4,7 @@ description: >-
   Verwaltung von Bestellungen und Rechnungen (Foodsoft-Menü: "Bestellungen" >
   "Bestellverwaltung" und "Abholtage" ; "Finanzen" > "Bestellungen abrechnen")
 published: true
-date: '2026-08-11T12:58:56.526Z'
+date: '2026-12-26T10:34:15.940Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-20T22:03:00.312Z'
@@ -25,7 +25,7 @@ Bestellungen durchlaufen in der Regel folgende Stadien, wobei eine Änderung mei
 4. Bestellung ist **abgrechnet**: Bestellung kann nicht mehr verändert werden, die Beträge wurden den Bestellgruppen von ihren Foodsoft-Konten endgültig abgebucht.
 
 Die folgende Skizze stellt diesen Lebenszyklus dar. Der blaue Pfeil in der Mitte deutet die Zeitachse an: 
-![bestellung.png](/uploads-de/admin_orders_bestellung.png =400x)
+![bestellung.png](/uploads-de/admin-orders-bestellung.png =400x)
 
 Die folgende Tabelle zeigt, was in welchem Stadium der Bestellung geschieht bzw. möglich ist.
 
@@ -73,13 +73,13 @@ Es gibt folgende zwei Arten von Bestellungen, die an unterschiedlichen Stellen e
 
 
 
-![lagerbestellung3.png](/uploads-de/admin_orders_lagerbestellung3.png =400x)
+![lagerbestellung3.png](/uploads-de/admin-orders-lagerbestellung3.png =400x)
 
 ## Bestellung bei Lieferant
 
 Bestellung bei Lieferantin anlegen: **Bestellungen > Bestellverwaltung > neue Bestellung anlegen** > Lieferant auswählen (Berechtigung Bestellen erforderlich)
 
-![bestellung-anlegen1.png](/uploads-de/admin_orders_bestellung-anlegen1.png)
+![bestellung-anlegen1.png](/uploads-de/admin-orders-bestellung-anlegen1.png)
 
 
 > *Bestellung kopieren* erspart bei regelmäßigen Bestellungen Aufwand. Allerdings werden dabei zunächst nur die Artikel der kopierten Bestellung übernommen. 
@@ -95,13 +95,13 @@ Bestellung bei Lieferantin anlegen: **Bestellungen > Bestellverwaltung > neue Be
 Bestellung für Foodcoop-Mitglieder aus dem Foodcoop [Lager](/de/documentation/admin/storage) anlegen: 
 **Artikel > Lager > Lagerbestellung online stellen** (Berechtigung Lieferanten oder Artikeldatenbank erforderlich)
 
-![lagerbestellung.png](/uploads-de/admin_orders_lagerbestellung.png)
+![lagerbestellung.png](/uploads-de/admin-orders-lagerbestellung.png)
 
 
 
 ## Details für Bestellung
 
-![admin-bestellung-neu-details.png](/uploads-de/admin_orders_neu-details.png)
+![admin-bestellung-neu-details.png](/uploads-de/admin-orders-neu-details.png)
 
 ### Bestellzeitraum: "Läuft vom", "Endet am"
 
@@ -121,7 +121,7 @@ Empfehlung, Bestellungen erst mit einem Enddatum zu versehen bzw. zu beenden, we
 
 ### Endeaktion: Optionen für Aktionen beim Bestellende
 
-![bestellung-anlegen.png](/uploads-de/admin_orders_bestellung-anlegen-endaktion.png)
+![bestellung-anlegen.png](/uploads-de/admin-orders-bestellung-anlegen-endaktion.png)
 
 - **keine automatische Aktion:** die Bestellung bleibt offen. Sinnvoll, wenn eine Mindestbestellmenge erreicht werden soll, und die Bestellung so lange hinausgezögert werden soll, bis sie erreicht wird. Oder wenn unklar ist, wann die Lieferung genau erfolgen wird (Abholdatum unbekannt).
 - **Bestellung beenden**: die Bestellung wird automatisch beendet, und kann dann auch nicht mehr geöffnet werden.
@@ -135,7 +135,7 @@ Empfehlung, Bestellungen erst mit einem Enddatum zu versehen bzw. zu beenden, we
 
 Kommentar zur Bestellung, wird den Mitgliedern im Bestellfenster angezeigt.
 
-![admin-bestellung-neu-details-notiz.png](/uploads-de/admin_orders_neu-details-notiz.png)
+![admin-bestellung-neu-details-notiz.png](/uploads-de/admin-orders-neu-details-notiz.png)
 
 
 
@@ -207,7 +207,7 @@ Komplette Artikelliste der Lieferantin wird angezeigt, nicht bestellte Artikel g
 
 Zusätzlich zu den direkten Bestellungen der Mitglieder kann bei einer Bestellung bei der Lieferantin in der Detailansicht der Bestellung eine Lagerbestellung (Foodcoop bestellt bei Lieferant um Lagerbestand aufzufüllen) hinzugefügt werden, solange die Bestellung noch offen ist. Diese Artikel scheinen dann in der Bestellliste, die an den Lieferanten geht, auch auf, nicht aber in der Abrechnung und bei “Bestellung annehmen”(?). Wenn die Artikel geliefert sind, ist fürs Lager nochmal extra eine Lieferung für diese Artikel anzulegen, damit sie in den Lagerbestand aufgenommen werden. Für die Rechnung sind dann sowohl Bestellung und (Lager-)Lieferung anzugeben.
 
-![lagerbestellung2.png](/uploads-de/admin_orders_lagerbestellung2.png)
+![lagerbestellung2.png](/uploads-de/admin-orders-lagerbestellung2.png)
 
 
 # Bestellung beenden
@@ -240,7 +240,7 @@ Das macht aber eigentlich nur Sinn, um das **Abholdatum anzupassen** oder nachzu
 > Hier gibt es einen Workaround, der entsprechende Links hinzufügt: [Javascripts, die Seiteninhalte anpassen](/de/documentation/admin/setting-javascripts)
 {.is-success}
 
-![admin_orders_pickup-links.png](/uploads-de/admin_orders_pickup-links.png)
+![admin_orders_pickup-links.png](/uploads-de/admin-orders-pickup-links.png)
 
 # Bestelllisten für Lieferantinnen
 
@@ -294,18 +294,18 @@ Foodcoop: http://www...
 
 ### Beispiel Email
 
-![admin_orders_email-supplier.png](/uploads-de/admin_orders_email-supplier.png)
+![admin_orders_email-supplier.png](/uploads-de/admin-orders-email-supplier.png)
 
 
 
 ## Beispiel Fax PDF
 
-![bestellung-download.png](/uploads-de/admin_orders_bestellung-download.png)
+![bestellung-download.png](/uploads-de/admin-orders-bestellung-download.png)
 
 In diesem Beispiel wurden bei den Artikel der Lieferantin keine Bestellnummern eingegeben, sodass die erste Spalte leer ist. 
 > Die Liefarantin druckt diese Liste aus und vermerkt in der ersten Spalte händisch die tatsächlich gelieferte Menge, falls es Abweichungen gibt. So wird die Bestellliste zum Lieferschein und kommt mit der Lieferung in die Foodcoop zurück.
 
-![bestellliste-faxpdf.png](/uploads-de/admin_orders_bestellliste-faxpdf.png) 
+![bestellliste-faxpdf.png](/uploads-de/admin-orders-bestellliste-faxpdf.png) 
 
 > Die Artikel sind alphabetisch nach Artikelname und im Gegensatz zu den Bestelllisten bei Bestellen auch nicht nach Kategorien sortiert. Achtung z.B. bei ähnlichen Produkten in verschiedenen Kategorien, z.B. Salat (Kategorie Gemüse) und Salat (Kategorie Pflanze).  
 {.is-warning}
@@ -334,23 +334,23 @@ Die Foodcoop benötigt Bestelllisten für die Aufteilung der eingegangenn Liefer
 
 In einem  Gruppen PDF sind die bestellten Artikel nach Bestellgruppen zusammengefasst. Diese Liste ist für die Mitglieder zum Abholen ideal. 
 
-![admin-bestellungen-gruppenpdf.png](/uploads-de/admin_orders_gruppenpdf.png)
+![admin-bestellungen-gruppenpdf.png](/uploads-de/admin-orders-gruppenpdf.png)
 
 ## Artikel PDF
 Ein Artikel PDF sind die bestellten Artikel nach Artikel zusammengefasst. Diese Liste ist fürs Aufteilen der Artikel  auf die Mitglieder ideal. 
 
-![admin-bestellungen-artikelpdf.png](/uploads-de/admin_orders_artikelpdf.png)
+![admin-bestellungen-artikelpdf.png](/uploads-de/admin-orders-artikelpdf.png)
 
 ## Matrix PDF
 
 Die Matrix Darstellung kombiniert die Gruppen- und Artikeldarstellung in einer einzelnen Matrix (Tabelle), eine Zeile für jeden Artikel und eine Spalte für jede Bestellgruppe, in den Matrixfeldern die jeweils bestellte Anzahl.
 Zusätzlich zur Matrix gibt es noch eine Liste *Artikelübersicht*.
 
-![admin_orders_matrixpdf-2.png](/uploads-de/admin_orders_matrixpdf-2.png){.align-center}
+![admin_orders_matrixpdf-2.png](/uploads-de/admin-orders-matrixpdf-2.png){.align-center}
 
 ## Fax PDF
 Das Fax PDF ist eine Liste der insgesamt bestellten Artikelmengen, ohne Aufschlüsselung, was davon jeweils welche Bestellgruppen bestellt haben. Diese Liste kann verwendet werden, um sie der Lieferantin nochmals zukommen zu lassen (falls das Original verloren gegangen ist), oder um die eingegangene Lieferung zu kontrollieren. 
-![admin-bestellungen-faxpdf.png](/uploads-de/admin_orders_faxpdf.png)
+![admin-bestellungen-faxpdf.png](/uploads-de/admin-orders-faxpdf.png)
 
 
 # Bestellungen an Lieferung anpassen
@@ -404,7 +404,7 @@ Wenn bei einer Bestellung auch für das Lager etwas mit bestellt wurde (siehe ob
 Unter *Bestellverwaltung > Beendet > Anzeigen >  Sortiert nach Gruppen/Artikeln* oder unter *Finanzen > Bestellungen abrechnen* kannst du die Aufteilung der gelieferten Artikel auf die Bestellgruppen anpassen.
 In der Bestellverwaltung:
 
-![admin_orders_bestellung-anpassen.png](/uploads-de/admin_orders_bestellung-anpassen.png)
+![admin_orders_bestellung-anpassen.png](/uploads-de/admin-orders-bestellung-anpassen.png)
 
 Es können auch **Kommazahlen** bei *Bekommen* eingeben werden. 
 - Beispiel oben: 2 Bestellgruppen haben je 2 kg Äpfel bestellt, wobei 1 Bestelleinheit gleich 1 kg ist. Geliefert wurde insgesamt  4,7 statt 4 kg. Lager erhält 2,2 kg und Anton 2,5 kg. 
@@ -423,7 +423,7 @@ Im Abrechnungsmenü sieht es folgendermaßen aus:
 
 Die veränderte Bestellmenge wird in den Bestelllisten berücksichtigt (Bestellt => *Bekommen*, *Preis* entspricht Menge *Bekommen*), sofern sie nach der Anpassung erstellt bzw. ausgedruckt werden:
 
-![admin_orders_bestellung-anpassen-pdf.png](/uploads-de/admin_orders_bestellung-anpassen-pdf.png)
+![admin_orders_bestellung-anpassen-pdf.png](/uploads-de/admin-orders-bestellung-anpassen-pdf.png)
 
 Den Bestellgruppen wird dann die tatsächlich erhaltene Menge bei der Abrechnung abgebucht.
 
@@ -505,11 +505,11 @@ Manche ProduzentInnen verrechnen pro Lieferung Transportkosten, manchmal auch ab
 2. Bestellung auswählen
 3. rechts oben *Artikel hinzufügen > Transportkosten bearbeiten* 
 
-![admin_finances_order_transportkosten_bearbeiten1.png](/uploads-de/admin_finances_order_transportkosten_bearbeiten1.png)
+![admin_finances_order_transportkosten_bearbeiten1.png](/uploads-de/admin-finances-order-transportkosten-bearbeiten1.png)
 
 4. Gesamte Transportkosten für Bestellung eingeben, inklusive Mehrwertsteuer (Produzentinnen weisen auf ihren Rechnungen oft den Netto Betrag aus und die Mehrwertsteuer wird erst für den Endbetrag dazu gerechnet). Auch ein negativer Betrag ist möglich, falls z.B. zu viel bereits in die Artikelpreise einkalkulierte Transportkosten abgezogen werden sollen.
 
-![admin_finances_order_transportkosten_bearbeiten2.png](/uploads-de/admin_finances_order_transportkosten_bearbeiten2.png)
+![admin_finances_order_transportkosten_bearbeiten2.png](/uploads-de/admin-finances-order-transportkosten-bearbeiten2.png)
 
 5. Transportkostenverteilung auswählen:
    1. **Kosten nicht auf die Bestellgruppen aufteilen**: Foodcoop übernimmt Transportkosten
