@@ -2,7 +2,7 @@
 title: Datenbank - phpMyAdmin
 description: Welche verstecken Features der Zugriff auf die Foodsoft-Datenbank bietet
 published: true
-date: '2026-06-05T18:38:01.083Z'
+date: '2026-12-26T10:34:16.394Z'
 tags: []
 editor: markdown
 dateCreated: '2023-04-09T02:10:13.914Z'
@@ -38,25 +38,25 @@ In der linken Seitenleiste siehst du, für welche Foodsoft-Instanzen du Zugriffs
 
 Für jede Foodsoft-Instanz ist eine Reihe an Tabellen gespeichert:
 
-![db_tabellen.png](/db_tabellen.png)
+![db_tabellen.png](/db-tabellen.png)
 
 In jeder Tabelle wird eine Reihe an Datensätzen gespeichert, beispielsweise sämtliche Artikel von allen Lieferantinnen.
 
-![db_datensaetze.png](/db_datensaetze.png)
+![db_datensaetze.png](/db-datensaetze.png)
 
 ## Datensätze bearbeiten
 
 Um einen Wert in einem Datensatz zu bearbeiten, einfach auf den Wert doppelklicken:
 
-![db_inline.png](/db_inline.png)
+![db_inline.png](/db-inline.png)
 
 Bei mehrzeiligen Werten kann es jedoch mühsam sein, sie "inline" zu bearbeiten. Dafür links auf "Bearbeiten" klicken. Im folgenden Menü können die Werte in einem größeren Feld bearbeitet werden.
 
-![db_bearbeiten.png](/db_bearbeiten.png)
+![db_bearbeiten.png](/db-bearbeiten.png)
 
 Danach musst die Änderungen am Datensatz noch speichern, indem du unten auf OK klickst:
 
-![db_speichern.png](/db_speichern.png)
+![db_speichern.png](/db-speichern.png)
 
 Oder du klickst im Browser einfach auf Zurück oder in der oberen Leiste auf Anzeigen, um die Bearbeitung abzubrechen.
 
@@ -83,7 +83,7 @@ anlegen, in die dann über die Benutzeroberfläche Daten eingetragen werden kön
 
 Benutzerdefinierte Felder werden zusammen mit den Standard-Felder angezeigt:
 
-![cf_bestellgruppe.drawio.png](/cf_bestellgruppe.drawio.png)
+![cf_bestellgruppe.drawio.png](/cf-bestellgruppe.drawio.png)
 
 > Benutzerdefinierte Felder für Lieferantinnen werden zwar angezeigt, Eingaben werden jedoch nicht gespeichert: [Issue 952](https://github.com/foodcoops/foodsoft/issues/952)
 {.is-danger}
@@ -94,19 +94,19 @@ Benutzerdefinierte Felder werden zusammen mit den Standard-Felder angezeigt:
 
 Die Konfiguration der benutzerdefinierten Felder wird in einem einzigen Datensatz in der Tabelle settings gespeichert.
 
-![db_settings.png](/db_settings.png)
+![db_settings.png](/db-settings.png)
 
 ### Datensatz für benutzerdefinierte Felder finden
 
 Stelle die Anzahl der Datensätze auf das Maximum und gib bei "Zeilen filtern" `.custom` ein, dann sollte ein Datensatz mit var = `foodcoop.<name>.custom_fields` erscheinen. Wenn nichts erscheint, probiere auf Seite 2, 3 ... zu blättern, bis er erscheint. Sollte er nicht existieren, musst du einen neuen Datensatz erstellen.
 
-![db_customfields.png](/db_customfields.png)
+![db_customfields.png](/db-customfields.png)
 
 ### Bearbeiten
 
 Klicke auf **Bearbeiten** und verändere den Wert unter Value. Beispiel:
 
-![db_cf_bearbeiten-.png](/db_cf_bearbeiten-.png)
+![db_cf_bearbeiten-.png](/db-cf-bearbeiten.png)
 
 ### Syntax: Felder für unterschiedliche Objekte
 
@@ -159,7 +159,7 @@ user:
 
 Das sieht dann so aus:
 
-![cf_beispiel.png](/cf_beispiel.png)
+![cf_beispiel.png](/cf-beispiel.png)
 
 > Eine Liste an möglichen Optionen findest du [hier](https://github.com/heartcombo/simple_form#available-input-types-and-defaults-for-each-column-type), jedoch funktionieren nicht all diese Datentypen ohne weiteres (z.B. werden die Eingaben nicht gespeichert).
 Die oben aufgelisten Datentypen sind erfolgreich getestet worden.
@@ -178,7 +178,7 @@ ordergroup:
     
 Die letzte Zeile bewirkt, dass im Menü `Neue Überweisungen eingeben` folgender Button erscheint:
 
-![mb_hinzufuegen.png](/mb_hinzufuegen.png)
+![mb_hinzufuegen.png](/mb-hinzufuegen.png)
 
 > Dadurch werden die Bestellgruppen hinzugefügt und jeweils der Wert, der als Mitgliedsbeitrag gespeichert ist, direkt als Betrag eingefügt.
 {.is-success}
@@ -208,7 +208,7 @@ Für FoodCoops mit digitaler Buchführung (d.h. alle Rechnungen werden digital p
 Mit einem Datenbankzugang (phpMyAdmin) lässt sich dies per SQL-Abfrage ermitteln.
 
 Wähle dazu in der Liste der Datenbanken deine Foodsoft aus uns anschließend auf den Reiter SQL:
-![sql_reiter.png](/sql_reiter.png)
+![sql_reiter.png](/sql-reiter.png)
 
 Kopiere folgende SQL-Abfrage und füge sie ein:
 
@@ -220,7 +220,7 @@ ORDER  BY i.id DESC;
 ```
 
 Um die Abfrage im phpMyAdmin zu speichern, gib ihr einen Namen:
-![sql_abfrage_speichern.png](/sql_abfrage_speichern.png)
+![sql_abfrage_speichern.png](/sql-abfrage-speichern.png)
 
 Klicke auf den Button **OK**, um die Abfrage auszuführen.
 
