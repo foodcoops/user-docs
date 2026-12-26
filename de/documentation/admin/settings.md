@@ -4,7 +4,7 @@ description: >-
   Erklärung zu globalen/administrativen Einstellungen der Foodsoft (Menü:
   "Administration")
 published: true
-date: '2026-12-26T10:34:15.892Z'
+date: '2026-08-03T11:58:12.676Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-21T00:20:52.701Z'
