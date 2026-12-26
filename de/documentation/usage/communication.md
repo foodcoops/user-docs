@@ -4,7 +4,7 @@ description: >-
   Foodsoft Nachrichten, Mitglieder Kontakte, Umfragen und ander Hilfsmittel zur
   Kommunikation in der Foodcoop
 published: true
-date: '2026-12-26T10:34:16.209Z'
+date: '2022-04-03T06:04:31.844Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-02T21:03:25.476Z'
