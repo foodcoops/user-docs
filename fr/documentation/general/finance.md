@@ -2,7 +2,7 @@
 title: Trésorier
 description: ''
 published: true
-date: '2026-12-26T10:33:59.209Z'
+date: '2021-10-03T10:08:34.656Z'
 tags: []
 editor: markdown
 dateCreated: '2021-03-21T11:42:04.483Z'
