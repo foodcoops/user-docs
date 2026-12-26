@@ -4,7 +4,7 @@ description: >-
   Rechnungen von Lieferantinnen digital ablegen, mit Bestellungen verknüpfen und
   Bezahlstatus
 published: true
-date: '2026-12-26T10:34:16.320Z'
+date: '2025-11-04T06:33:07.639Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-20T23:05:17.349Z'
