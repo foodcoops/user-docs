@@ -2,7 +2,7 @@
 title: Lieferantinnen und Artikel
 description: Verwaltung von Lieferantinnen und Artikeln (Foodsoft-Menü "Artikel")
 published: true
-date: '2026-12-26T10:33:59.729Z'
+date: '2026-04-12T00:23:37.470Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-20T21:50:56.992Z'
