@@ -2,7 +2,7 @@
 title: Tutorial - How to create a new order
 description: ''
 published: true
-date: '2026-12-26T10:33:59.411Z'
+date: '2021-10-02T16:22:34.511Z'
 tags: []
 editor: markdown
 dateCreated: '2021-03-25T01:21:47.276Z'
