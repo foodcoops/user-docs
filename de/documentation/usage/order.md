@@ -2,7 +2,7 @@
 title: Bestellungen
 description: Überblick und Anleitungen zur Bestellung sowie Abholung
 published: true
-date: '2025-06-24T07:53:47.738Z'
+date: '2026-12-26T10:34:16.132Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-02T21:00:01.863Z'
@@ -42,7 +42,7 @@ Im folgenden Abschnitt siehst du, wie die Bestellungen dieses Beispiels in der F
 
 Die Bestellungen Überblicksseite erreichst du über das [Menü Bestellungen > Bestellen!](/de/documentation/usage/navigation). 
 
-![bestellen.png](/uploads-de/usage_order_bestellen.png)
+![bestellen.png](/uploads-de/usage-order-bestellen.png)
 
 
  
@@ -123,7 +123,7 @@ Abgerechnete Bestellungen sind üblicherweise jene, wo die Lieferantin der Foodc
 1. auf die Bestellung der Lieferantin klicken
 1. die Bestellmengen anpassen durch + und - Schaltflächen
 1. die Bestellung speichern
-![usage_order_bestellen2.png](/uploads-de/usage_order_bestellen2.png)
+![usage_order_bestellen2.png](/uploads-de/usage-order-bestellen2.png)
 
 Danach siehst du zusammenfassend eine Übersicht über die Artikel, die du bestellt hast. 
 
@@ -155,7 +155,7 @@ Sobald ein Artikel ausgewählt ist, indem die Anzahl der bestellten Einheiten ve
 - ins Weiße rechts über den Artikeln tipps,  oder 
 - auf eine der grau hinterlegten Kategorie-Überschriften:
 
-![usage_order_bestellen-smartphone.png](/uploads-de/usage_order_bestellen-smartphone.png =400x)
+![usage_order_bestellen-smartphone.png](/uploads-de/usage-order-bestellen-smartphone.png =400x)
 
 > Fehlerbeschreibung auf der Foodsuft Entwicklungsplattform: \
 https://github.com/foodcoops/foodsoft/issues/665
