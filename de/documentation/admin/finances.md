@@ -2,7 +2,7 @@
 title: Finanzen
 description: 'Überblicksseite zu Finanzfunktionen sowie Verwendung (Menü: "Finanzen")'
 published: true
-date: '2026-12-26T10:33:59.906Z'
+date: '2021-11-30T15:23:21.338Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-20T22:45:06.246Z'
