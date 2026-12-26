@@ -1,11 +1,14 @@
 ---
 title: Benutzerinnen-Verwaltung
-description: Verwaltung aller Mitglieder, deren Foodsoft-Konten und Bestellgruppen (Menü "Administration" > "Benutzerinnen", "Bestellgruppen", "Arbeitsgruppen", "Nachrichtengruppen")
+description: >-
+  Verwaltung aller Mitglieder, deren Foodsoft-Konten und Bestellgruppen (Menü
+  "Administration" > "Benutzerinnen", "Bestellgruppen", "Arbeitsgruppen",
+  "Nachrichtengruppen")
 published: true
-date: 2021-10-13T09:47:34.306Z
-tags: 
+date: '2026-12-26T10:34:00.201Z'
+tags: []
 editor: markdown
-dateCreated: 2021-04-21T00:39:19.334Z
+dateCreated: '2021-04-21T00:39:19.334Z'
 ---
 
 
@@ -108,10 +111,6 @@ Spalte Aktionen *Bearbeiten* klicken, oder *Details anzeigen (auf Name klicken) 
 > Hier fehlt noch eine Beschreibung.
 {.is-danger}
 
-### Anhänge
-
-Bei jeder Benutzerin können Dateien hochgeladen werden (JPEG, PNG oder PDF), z.B. eine unterschriebene Beitrittserklärung. In der Detailansicht der Benutzerin können sie geöffnet, unter *Bearbeiten* einzeln gelöscht werden.
-
 ## Passwort vergessen
 
 Es ist auch für Foodsoft Administratorinnen nicht möglich, die Passwörter von Benutzerinnen nachzusehen, wenn diese es vergessen haben (außer die Administratorin hat es selbst vergeben und kann sich noch erinnern), da die Passwörter in der Foodsoft nur verschlüsselt abgelegt sind. Administratorinnen können in so einem Fall nur das **Passwort neu setzen**.
@@ -193,7 +192,7 @@ Menü *Artikel* wird angezeigt, kann Lieferanten, Lager und Lagerartikel einsehe
 
 ### Artikeldatenbank (Artikel)
 
-Wird als Berechtigung „Artikel“ angezeigt, beim Einstellen heißt die Berechtigung „Artikeldatenbank“. Menü *Artikel* wird angezeigt, alle Unterpunkte inklusive [Artikeleinheiten](/de/documentation/admin/suppliers#artikeleinheiten) können eingesehen und bearbeitet werden, auch *Lieferanten* (schließt Berechtigung Lieferanten mit ein).
+Wird als Berechtigung „Artikel“ angezeigt, beim Einstellen heißt die Berechtigung „Artikeldatenbank“. Menü *Artikel* wird angezeigt, alle Unterpunkte können eingesehen und bearbeitet werden, auch *Lieferanten* (schließt Berechtigung Lieferanten mit ein).
 
 ...
 
@@ -287,4 +286,5 @@ Berechtigt zu:
 
 > Hier fehlt noch ein Text.
 {.is-danger}
+
 
