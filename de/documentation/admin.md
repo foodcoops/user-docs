@@ -2,10 +2,10 @@
 title: Administration
 description: Dokumentation zur Administration der Foodsoft
 published: true
-date: 2023-04-24T18:56:55.736Z
-tags: 
+date: '2026-12-26T10:34:00.545Z'
+tags: []
 editor: markdown
-dateCreated: 2021-11-30T14:14:40.210Z
+dateCreated: '2021-11-30T14:14:40.210Z'
 ---
 
 # Foodsoft Administration
@@ -14,7 +14,6 @@ Was die Foodosft alles kann, wobei und wie sie eure Foodcoop unterstützen kann,
 
 
 - [Überblick](/de/documentation/admin/general)Funktionsüberblick, Navigation, technische Voraussetzungen, Installation und allgemeine Tipps
-- [Umstieg auf Foodsoft 5](/de/documentation/admin/foodsoft-5)Was sich gegenüber Foodsoft 4 ändert, und was nach dem Update zu tun ist
 - [Lieferantinnen, Artikel und Kategorien](/de/documentation/admin/suppliers)Verwaltung von Lieferantinnen und Artikeln
 - [Bestellungen](/de/documentation/admin/orders)Verwaltung von Bestellungen und Rechnungen
 - [Lager](/de/documentation/admin/storage)Verwalten des Foodcoop-Lagers und Produktinventars
