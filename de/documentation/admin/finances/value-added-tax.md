@@ -2,10 +2,10 @@
 title: Brutto, Netto, Mehrwertsteuer
 description: Steuerliches in Foodcoop erfassen und verwalten
 published: true
-date: 2022-10-30T19:59:38.416Z
-tags: 
+date: '2026-12-26T10:34:00.254Z'
+tags: []
 editor: markdown
-dateCreated: 2021-04-22T09:16:46.231Z
+dateCreated: '2021-04-22T09:16:46.231Z'
 ---
 
 # Mehrwertsteuer (Österreich)
@@ -113,3 +113,4 @@ Manche Landwirte verrechnen einen Einheitssteuersatz von 13 %.
 
 > Wenn sich wer auskennt, unter welchen  für Foodcoops relevanten Bedingungen dieser Mehrwertsteuersatz zum Einsatz kommen kann, bitte hier ergänzen.
 {.is-danger}
+
