@@ -4,7 +4,7 @@ description: >-
   Verwaltung der Guthaben-Konten aller Foodcoop-Mitglieder und Transaktionen
   (Menü "Finanzen" > "Konten verwalten")
 published: true
-date: '2026-02-14T13:12:45.079Z'
+date: '2026-12-26T10:34:16.360Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-20T23:12:07.102Z'
@@ -64,7 +64,7 @@ Die Kontotransaktionsklassen sowie -typen können in den Administrativen Einstel
 #### Kontotransaktionsklasse
 Blauer Knopf (rechts oben) "Kontotransaktionsklasse anlegen" öffnet Dialog:
 
-![admin_finances_accounts_transaktionsklasse-erstellen.png](/uploads-de/admin_finances_accounts_transaktionsklasse-erstellen.png){.align-center}
+![admin_finances_accounts_transaktionsklasse-erstellen.png](/uploads-de/admin-finances-accounts-transaktionsklasse-erstellen.png){.align-center}
 
 * **Name:** Name der Transaktionsklasse
 
@@ -72,7 +72,7 @@ Blauer Knopf (rechts oben) "Kontotransaktionsklasse anlegen" öffnet Dialog:
 
 Bei Transaktionsklasse in der neuer Typ erstellt werden soll, auf grünen Kopf "Neuen Kontotransaktionstyp anlegen" drücken. Folgender Dialog öffnet sich:
 
-![admin_finances_accounts_kontotransaktionstyp-erstellen.png](/uploads-de/admin_finances_accounts_kontotransaktionstyp-erstellen.png){.align-center}
+![admin_finances_accounts_kontotransaktionstyp-erstellen.png](/uploads-de/admin-finances-accounts-kontotransaktionstyp-erstellen.png){.align-center}
 
 * **Name (notwendig):** Name des Kontotransaktionstyp
 * **Kontotransaktionsklasse (notwendig):** Kontotransaktionsklasse in der -typ angelegt wird
