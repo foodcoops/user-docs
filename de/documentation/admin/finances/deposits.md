@@ -2,10 +2,10 @@
 title: Pfand
 description: Wie Pfand in Foodcoops gehandhabt und in Foodsoft erfasst werden kann
 published: true
-date: 2021-11-29T16:45:39.970Z
-tags: 
+date: '2026-12-26T10:34:00.374Z'
+tags: []
 editor: markdown
-dateCreated: 2021-06-06T17:40:08.481Z
+dateCreated: '2021-06-06T17:40:08.481Z'
 ---
 
 # Pfand in der Foodcoop
@@ -60,7 +60,7 @@ Mögliche Fehlerquellen:
 # Pfand in der Foodsoft
 
 ## Pfand Aufschlag bei Artikeln berücksichtegen
-Siehe [Lieferantinnen](/de/documentation/admin/suppliers) > Artikel anlegen/bearbeiten: Pfand für Artikel eingeben. Das Pfand gilt pro Liefereinheit, bei einer Kiste mit 6 Flaschen also für alle 6 Flaschen zusammen.
+Siehe [Lieferantinnen](/de/documentation/admin/suppliers) > Artikel anlegen/bearbeiten: Pfand für Artikel eingeben.
 Das Pfand wird in den Artikelpreis inkludiert, scheint beim Bestellen nicht extra ausgewiesen auf.
 
 ## Pfand bei Rechnungen von Lieferantinnen
