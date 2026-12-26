@@ -1,11 +1,11 @@
 ---
 title: Finanzen
-description: Überblicksseite zu Finanzfunktionen sowie Verwendung (Menü: "Finanzen")
+description: 'Überblicksseite zu Finanzfunktionen sowie Verwendung (Menü: "Finanzen")'
 published: true
-date: 2021-11-30T15:23:18.794Z
-tags: 
+date: '2026-12-26T10:33:59.906Z'
+tags: []
 editor: markdown
-dateCreated: 2021-04-20T22:45:06.246Z
+dateCreated: '2021-04-20T22:45:06.246Z'
 ---
 
 Neben der Abwicklung von Bestellungen bietet die Foodsoft auch Unterstützung bei der finanzellen Abwicklung durch die Verwaltung von Mitglieder Guthaben, Lieferantinnen-Rechnungen und Foodcoop-Bankkonto.
