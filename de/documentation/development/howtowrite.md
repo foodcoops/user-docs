@@ -2,10 +2,10 @@
 title: Leitfaden Foodosoft Dokumentation
 description: Leitfaden zur Bearbeitung von Beiträgen dieser Foodosoft Dokumentation
 published: true
-date: 2025-09-09T21:25:25.054Z
-tags: 
+date: '2026-12-26T10:34:00.497Z'
+tags: []
 editor: markdown
-dateCreated: 2021-10-06T10:35:36.615Z
+dateCreated: '2021-10-06T10:35:36.615Z'
 ---
 
 Dieser Leitfaden bezieht sich auf alle Teile der Dokumentation und soll helfen, einen einheitlichen Standard in Formulierungen und Layout zu erreichen.
@@ -171,5 +171,6 @@ Beispiele:
   - Breite des Browserfensters: 1000 Pixel (innen)
   - Namen von realen Benutzerinnen, Lieferantinnen: unlesbar machen (ausgrauen); bevorzugt: Fantasienamen in der Demoinstanz verwenden
   - bevorzugtes Bildformat: PNG (.png)
+
 
 
