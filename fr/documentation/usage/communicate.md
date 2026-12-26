@@ -2,7 +2,7 @@
 title: Communiquer
 description: ''
 published: true
-date: '2026-12-26T10:33:59.130Z'
+date: '2021-10-01T14:20:21.160Z'
 tags: []
 editor: markdown
 dateCreated: '2021-03-21T11:38:19.473Z'
