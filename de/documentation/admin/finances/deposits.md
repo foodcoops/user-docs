@@ -2,7 +2,7 @@
 title: Pfand
 description: Wie Pfand in Foodcoops gehandhabt und in Foodsoft erfasst werden kann
 published: true
-date: '2026-12-26T10:34:00.374Z'
+date: '2021-11-29T16:45:42.877Z'
 tags: []
 editor: markdown
 dateCreated: '2021-06-06T17:40:08.481Z'
