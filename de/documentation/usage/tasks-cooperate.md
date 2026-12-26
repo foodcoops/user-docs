@@ -4,7 +4,7 @@ description: >-
   Beschreibung der Funktionen zur Koordination und transparenten
   Aufgabenverteilung
 published: true
-date: '2026-12-26T10:34:16.235Z'
+date: '2021-11-30T15:07:26.831Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-02T21:06:37.853Z'
