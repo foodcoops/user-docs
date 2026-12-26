@@ -4,7 +4,7 @@ description: >-
   Verwaltung von Bestellungen und Rechnungen (Foodsoft-Menü: "Bestellungen" >
   "Bestellverwaltung" und "Abholtage" ; "Finanzen" > "Bestellungen abrechnen")
 published: true
-date: '2026-12-26T10:34:15.940Z'
+date: '2026-08-11T12:58:56.526Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-20T22:03:00.312Z'
