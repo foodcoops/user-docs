@@ -2,7 +2,7 @@
 title: Anwendung
 description: Anwendung Startseite
 published: true
-date: '2026-12-26T10:34:00.523Z'
+date: '2021-12-07T11:50:08.715Z'
 tags: []
 editor: markdown
 dateCreated: '2021-11-24T19:18:58.904Z'
