@@ -4,7 +4,7 @@ description: >-
   Grundlegende Informationen für Benützerinnen, Aufbau und Navigation in der
   Foodsoft
 published: true
-date: '2026-12-26T10:34:16.035Z'
+date: '2021-12-15T00:11:59.388Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-02T20:46:00.758Z'
