@@ -2,7 +2,7 @@
 title: Begriffsklärungen
 description: Definitionen und Bedeutungen von Begriffen in der Foodsoft
 published: true
-date: '2026-12-26T10:34:00.226Z'
+date: '2022-10-30T19:55:31.723Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-22T08:40:25.460Z'
