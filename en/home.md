@@ -2,19 +2,19 @@
 title: Home
 description: Homepage
 published: true
-date: 2021-10-01T13:11:13.193Z
-tags: 
+date: '2026-12-26T10:33:58.922Z'
+tags: []
 editor: markdown
-dateCreated: 2021-03-17T13:39:44.275Z
+dateCreated: '2021-03-17T13:39:44.275Z'
 ---
 
-# Home
+# Foodsoft Documentation
 
-Here comes some nice text.
+> This should be an English version of the foodsoft documentation. Actually the documentation is only available [in German](/de/home).
+{.is-info}
 
-And an additional paragrah...
 
-* a
-* b
 
-ok
+> Hier soll eine englische Dokumentation der Foodsoft entstehen. Derzeit gibt es nur die [deutsche Version](/de/home).
+{.is-success}
+
