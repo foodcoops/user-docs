@@ -2,7 +2,7 @@
 title: Administration
 description: Dokumentation zur Administration der Foodsoft
 published: true
-date: '2026-12-26T10:34:00.545Z'
+date: '2023-04-24T18:56:58.424Z'
 tags: []
 editor: markdown
 dateCreated: '2021-11-30T14:14:40.210Z'
