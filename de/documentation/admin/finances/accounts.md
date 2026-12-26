@@ -1,11 +1,13 @@
 ---
 title: Foodsoft-Konten für Guthaben der Mitglieder
-description: Verwaltung der Guthaben-Konten aller Foodcoop-Mitglieder und Transaktionen (Menü "Finanzen" > "Konten verwalten")
+description: >-
+  Verwaltung der Guthaben-Konten aller Foodcoop-Mitglieder und Transaktionen
+  (Menü "Finanzen" > "Konten verwalten")
 published: true
-date: 2026-02-14T13:12:42.419Z
-tags: 
+date: '2026-12-26T10:34:00.019Z'
+tags: []
 editor: markdown
-dateCreated: 2021-04-20T23:12:07.102Z
+dateCreated: '2021-04-20T23:12:07.102Z'
 ---
 
 Jede Bestellgruppe hat in der Foodsoft automatisch ein virtuelles Konto, das ein Guthaben für die Bestellgruppe darstellt. Die Guthabenstände können von Finanzberechtigten in der Foodsoft manuell verändert werden (z.B. aufgrund von Zahlunsgeingängen im Ebanking des Foodcoop Bankkontos), oder automatisch durch eine Anbindung der Foodsoft an das Bankkonto der Foodsoft. Die Foodsoft kann die Kosten für Bestellungen und Mitgliedsbeiträge von diesem Guthaben abbuchen. 
