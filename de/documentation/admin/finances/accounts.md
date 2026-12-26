@@ -4,7 +4,7 @@ description: >-
   Verwaltung der Guthaben-Konten aller Foodcoop-Mitglieder und Transaktionen
   (Menü "Finanzen" > "Konten verwalten")
 published: true
-date: '2026-12-26T10:34:16.360Z'
+date: '2026-02-14T13:12:45.079Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-20T23:12:07.102Z'
