@@ -1,11 +1,11 @@
 ---
-title: Foodsoft Demoinstallationen 
+title: Foodsoft Demoinstallationen
 description: Zum Ausprobieren der Foodsoft
 published: true
-date: 2021-10-03T10:21:29.607Z
-tags: 
+date: '2026-12-26T10:34:00.353Z'
+tags: []
 editor: markdown
-dateCreated: 2021-06-06T13:23:54.170Z
+dateCreated: '2021-06-06T13:23:54.170Z'
 ---
 
 In den folgenden Demo-Versionen kannst du die Foodsoft ausprobieren. Das ist auch nützlich, wenn ihr schon eine Foodsoft habt, aber du etwas probieren möchtest, ohne in eurer Foodsoft etwas zu verändern oder kaputt zu machen, oder um Testdaten zu erzeugen, die in eurer Foodsoft nicht sichtbar sein sollen.
@@ -27,3 +27,4 @@ In den folgenden Demo-Versionen kannst du die Foodsoft ausprobieren. Das ist auc
 
 > Das Anlegen von Bestellungen funktioniert nun wieder (September 2021).
 {.is-success}
+
