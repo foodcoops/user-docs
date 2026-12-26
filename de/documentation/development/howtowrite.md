@@ -2,7 +2,7 @@
 title: Leitfaden Foodosoft Dokumentation
 description: Leitfaden zur Bearbeitung von Beiträgen dieser Foodosoft Dokumentation
 published: true
-date: '2026-12-26T10:34:00.497Z'
+date: '2025-09-09T21:25:27.614Z'
 tags: []
 editor: markdown
 dateCreated: '2021-10-06T10:35:36.615Z'
