@@ -2,7 +2,7 @@
 title: Überblick
 description: Funktionsüberblick und Einsatzmöglichkeiten der Foodsoft
 published: true
-date: '2026-12-26T10:34:16.256Z'
+date: '2026-04-27T19:45:11.059Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-20T19:57:55.363Z'
