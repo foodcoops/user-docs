@@ -4,7 +4,7 @@ description: >-
   Erklärung des eigenen Foodsoft-Kontos und -Bestellgruppe, persönliche
   Einstellungen, Zahlungsreferenzrechner
 published: true
-date: '2026-12-26T10:33:59.558Z'
+date: '2025-12-16T16:47:09.542Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-02T20:58:16.893Z'
