@@ -1,11 +1,13 @@
 ---
 title: Kommunikation
-description: Foodsoft Nachrichten, Mitglieder Kontakte, Umfragen und ander Hilfsmittel zur Kommunikation in der Foodcoop
+description: >-
+  Foodsoft Nachrichten, Mitglieder Kontakte, Umfragen und ander Hilfsmittel zur
+  Kommunikation in der Foodcoop
 published: true
-date: 2022-04-03T06:04:13.494Z
-tags: 
+date: '2026-12-26T10:33:59.624Z'
+tags: []
 editor: markdown
-dateCreated: 2021-04-02T21:03:25.476Z
+dateCreated: '2021-04-02T21:03:25.476Z'
 ---
 
 # Foodsoft Nachrichten
@@ -252,6 +254,7 @@ https://forum.foodcoops.net/
 
 > Zugang mit eigenen Foodsoft-Kontodaten: Anmeldung bzw. einmalige Registrierung über deine Foodcoop notwendig. Freischaltung abwarten.
 {.is-info}
+
 
 
 
