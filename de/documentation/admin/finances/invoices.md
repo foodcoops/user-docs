@@ -4,7 +4,7 @@ description: >-
   Rechnungen von Lieferantinnen digital ablegen, mit Bestellungen verknüpfen und
   Bezahlstatus
 published: true
-date: '2025-11-04T06:33:07.639Z'
+date: '2026-12-26T10:34:16.320Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-20T23:05:17.349Z'
@@ -49,7 +49,7 @@ Eine neue Rechnung kann angelegt werden unter
 
 Hier ein Beispiel für eine Papierrechnung und die entsprechenden Eingaben in der Foodsoft, wie im Folgenden im Detail beschrieben.
 
-![rechnung-beispiel-fs.png](/uploads-de/admin_finances_invoices_rechnung-beispiel-fs.png)
+![rechnung-beispiel-fs.png](/uploads-de/admin-finances-invoices-rechnung-beispiel-fs.png)
 
 In der neuen Rechnung ist anzugeben:
 
@@ -65,7 +65,7 @@ Lieferantin auswählen.
 
 In den Feldern **Lager-Lieferung** und **Bestellung** solltest du jene Lager-Lieferung(en) und/oder jene Bestellung(en) auswählen, für die die Rechnung ausgestellt wurde. Damit ist klar, ob die Lieferantin für eine Lieferung/Bestellung eine Rechnung ausgestellt hat, und der Rechnungsberag kann mit dem Guthaben, das den Mitgliedern abgebucht wird (bzw. das als Warenwert ins Lager eingegangen ist), verglichen werden. Dies ist die einzige echte Kontrollmöglichkeit, um zu schauen, dass die Foodcoop keinen Verlust, aber auch keinen unerwünschten Gewinn macht - daher ist dieser Schritt sehr wichtig.
 
-![rechnung-bestellung-lieferung.png](/uploads-de/admin_finances_invoices_rechnung-bestellung-lieferung.png =400x)
+![rechnung-bestellung-lieferung.png](/uploads-de/admin-finances-invoices-rechnung-bestellung-lieferung.png =400x)
     
 -  **[Lager-Lieferung](./Lager)**: **bei Rechnung für eine Bestellung leer lassen**. Wenn für diesen Produzenten [Lagerartikel](./Lager) über die Funktion *Artikel > Lager > neue Lieferung* eingebucht  wurden, die noch keiner Rechnung zugeordnet sind, können diese  hier ausgewählt werden. Mehrere Lieferungen können dabei in  einer gemeinsamen Rechnung ausgewählt werden.
 -  **[Bestellung](./Bestellung)**: wenn es für diesen Produzenten abgeschlossene, aber noch nicht abgerechnete Bestellungen gibt, die noch keiner Rechnung zugeordnet sind, können diese hier ausgewählt werden. Mehrere Bestellungen können dabei in einer gemeinsamen  Rechnung ausgewählt werden.
@@ -126,7 +126,7 @@ Von Rechnung übernehmen. Wenn nicht bekannt, das Datum der Lieferung (eruierbar
 
 Für die Eingabe des Datums gibt es folgende alternative Möglichkeiten:
 
-![admin_finances_invoices_date.png](/uploads-de/admin_finances_invoices_date.png)
+![admin_finances_invoices_date.png](/uploads-de/admin-finances-invoices-date.png)
 
 1. Über die **Kalenderfunktion**: ins Eingabefeld klicken, es erscheinent ein Kalender, das aktuelle Datum ist gelb hinterlegt. Auf das gewünschte Datum klicken, wodurch dieses blau wird und im Eingebefeld erscheint. Diese Art ist auf mobilen Geräten aufgrund des kleinen Displays oft schwierig anzuwenden. 
 1. **Eingabe im Textfeld genau im Format** `2021-09-30` (also zuerst Jahr 4-stellig, Bindestrich, in der Mitte Monat zweistellig ggf. mit führender Null, Bindestrich, am Ende Tag zweistellig ggf. mit führender Null). 
@@ -312,7 +312,7 @@ Falls nicht, bedeutet das:
 ## Unbezahlte Rechnungen
 Die Seite *unbezahlte Rechnungen* kann über *Finanzen > Übersicht* oder *Finanzen > Rechnungen* aufgerufen werden. Es werden nach Produzentinnen gruppiert alle unbezahlten Rechnungen (keine Datum bei *bezahlt am* eingetragen) aufgelistet:
 
-![admin_finances_order_transportkosten_unbezahlte_rechnungen.png](/uploads-de/admin_finances_order_transportkosten_unbezahlte_rechnungen.png) 
+![admin_finances_order_transportkosten_unbezahlte_rechnungen.png](/uploads-de/admin-finances-order-transportkosten-unbezahlte-rechnungen.png) 
 
 * Rechnungsdatum, Rechnungsnummer, Rechnungsbetrag, Foodcoop-Gewinn
 * IBAN, falls für [Lieferantin](/de/documentation/admin/suppliers) hinterlegt
@@ -363,19 +363,19 @@ Beispiel:
 
 > Beim Erstellen oder Bearbeiten der Rechnung beim Auswählen der Bestellung scheinen die Transportkosten zunächst nicht auf, wenn sie vorher schon [zur Bestellung hinzugefügt wurden](/de/documentation/admin/orders): 
 >
-> ![admin_finances_order_transportkosten_rechnung_bearbeiten.png](/uploads-de/admin_finances_order_transportkosten_rechnung_bearbeiten.png)
+> ![admin_finances_order_transportkosten_rechnung_bearbeiten.png](/uploads-de/admin-finances-order-transportkosten-rechnung-bearbeiten.png)
 {.is-warning}
 
 
 
-> Ebenbso werden Transportkosten nicht in der Ansicht einzelner Bestellungen unter *Finanzen > Bestellungen abrechnen* angezeigt: ![admin_finances_order_transportkosten_bestellung_abrechnen.png](/uploads-de/admin_finances_order_transportkosten_bestellung_abrechnen.png)
+> Ebenbso werden Transportkosten nicht in der Ansicht einzelner Bestellungen unter *Finanzen > Bestellungen abrechnen* angezeigt: ![admin_finances_order_transportkosten_bestellung_abrechnen.png](/uploads-de/admin-finances-order-transportkosten-bestellung-abrechnen.png)
 {.is-warning}
 
 
 
 > Transportkosten werden bei der Rechnungsbilanz beim Betrag der Bestellung berücksichtigt unter *Rechnung Detailansicht*, *Unbezahlte Rechnungen* :
-> ![admin_finances_order_transportkosten_rechnung.png](/uploads-de/admin_finances_order_transportkosten_rechnung.png)
-> ![admin_finances_order_transportkosten_unbezahlte_rechnungen.png](/uploads-de/admin_finances_order_transportkosten_unbezahlte_rechnungen.png) 
+> ![admin_finances_order_transportkosten_rechnung.png](/uploads-de/admin-finances-order-transportkosten-rechnung.png)
+> ![admin_finances_order_transportkosten_unbezahlte_rechnungen.png](/uploads-de/admin-finances-order-transportkosten-unbezahlte-rechnungen.png) 
 {.is-success}
 
 > Wenn Transportkosten angelegt, aber nicht auf die Bestellgruppen aufgeteilt werden, muss die Foodcoop dafür aufkommen. Das scheint derzeit in den Bilanzen nicht auf, es wirkt so, als ob die Bestellgruppen dafür aufkommen würden. Ebenso wenn die Transportkosten zwar auf die Bestellgruppen aufgeteilt werden, aber eine Lager-Bestellung dabei ist, muss die Foodcoop für die Transportkosten der Lagerbestellung aufkommen. Mit diesem Änderungsvorschlag für die Foodsoft sollte das korrekt berücksichtigt werden: https://github.com/foodcoops/foodsoft/pull/1075 bzw. https://github.com/foodcoopsat/foodsoft/pull/5
