@@ -4,7 +4,7 @@ description: >-
   Funktionen zum Verteilen und gemeinsamen Bearbeiten von Informationen sowie
   Dokumenten
 published: true
-date: '2026-12-26T10:34:16.167Z'
+date: '2021-11-30T15:09:42.768Z'
 tags: []
 editor: markdown
 dateCreated: '2021-04-02T21:12:37.149Z'
