@@ -1,11 +1,13 @@
 ---
 title: Informationssammlung & Dokumente
-description: Funktionen zum Verteilen und gemeinsamen Bearbeiten von Informationen sowie Dokumenten
+description: >-
+  Funktionen zum Verteilen und gemeinsamen Bearbeiten von Informationen sowie
+  Dokumenten
 published: true
-date: 2021-11-30T15:09:39.985Z
-tags: 
+date: '2026-12-26T10:33:59.670Z'
+tags: []
 editor: markdown
-dateCreated: 2021-04-02T21:12:37.149Z
+dateCreated: '2021-04-02T21:12:37.149Z'
 ---
 
 
